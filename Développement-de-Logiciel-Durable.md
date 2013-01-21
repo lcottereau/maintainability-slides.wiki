@@ -1,5 +1,3 @@
-# Développement de Logiciel Durable
-
 ## Synopsis
 
 * PRESENTATION
