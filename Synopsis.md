@@ -122,6 +122,7 @@
             * expliquer le principe (parler des beans en injection de dépendance Spring/J2EE CDI)
             * une démo avec du code (avant après sur le site, peut-être aussi avec des beans métier)
             * évoquer les difficultés (éditeurs, debug, ...) comme avec les techniques AOP
+        * évoquer rapidement Joda Time
         * [DRY - don't WET (write everything twice)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
             * "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system." - The Pragmatic Programmer
         * convention over configuration (allusion à maven, documentation, choix des bibliothèques et frameworks exactement adaptés)
@@ -318,7 +319,7 @@
             * Pour certains outils (vcs), il faut pouvoir garder l'historique
     * stratégie de mise en place
         * peut-être lourd à gérer et à maintenir. 
-            * Bien savoir ce qu'on en attent et le partager avec la direction.
+            * Bien savoir ce qu'on en attend et le partager avec la direction.
             * utile uniquement si c'est vraiment utilisé
         * sauf si stratégie d'entreprise, mieux vaut y aller graduellement
         * certaines applications tout compris ou dans le nuage peuvent aider
