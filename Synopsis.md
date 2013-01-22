@@ -95,6 +95,7 @@
     * [code "expressif"](http://blog.xebia.fr/2013/01/14/craftsman-recipes-de-lart-de-bien-nommer-les-concepts/) (trouver une meilleure expression ?)
         * comparaison entre 3 codes (1 tout un bloc incompréhensible, 1 avec des noms parlants, 1 avec une fonction et une variable en plus)
         * évoquer la pratique de la métaphore en XP
+        * parler de Joda Time, en évoquant la [JSR 310](jcp.org/en/jsr/detail?id=310) probablement dans Java 8
     * Less is More
         * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile)
         * __le moins de code possible, le moins de doc possible__
@@ -122,7 +123,6 @@
             * expliquer le principe (parler des beans en injection de dépendance Spring/J2EE CDI)
             * une démo avec du code (avant après sur le site, peut-être aussi avec des beans métier)
             * évoquer les difficultés (éditeurs, debug, ...) comme avec les techniques AOP
-        * évoquer rapidement Joda Time
         * [DRY - don't WET (write everything twice)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
             * "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system." - The Pragmatic Programmer
         * convention over configuration (allusion à maven, documentation, choix des bibliothèques et frameworks exactement adaptés)
