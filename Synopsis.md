@@ -1,4 +1,3 @@
-
 * PRESENTATION
     * expérience professionnelle dans le développement et le management d'équipes de développeurs
         * entreprises
@@ -97,6 +96,7 @@
         * comparaison entre 3 codes (1 tout un bloc incompréhensible, 1 avec des noms parlants, 1 avec une fonction et une variable en plus)
         * évoquer la pratique de la métaphore en XP
     * Less is More
+        * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile)
         * __le moins de code possible, le moins de doc possible__
         * /!\ meilleur conseil à des futurs dev : comprendre chaque bout de code écrit ou maintenu
             * pas de code en trop, pas de bugs techniques (inadmissibles)
