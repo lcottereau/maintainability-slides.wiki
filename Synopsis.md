@@ -102,6 +102,7 @@
             * pas de code en trop, pas de bugs techniques (inadmissibles)
             * c'est ce qui différencie un bon développeur d'un mauvais développeur
             * veille techniques, lecture des specs techniques, curiosité permanente, pas de pré-suppositions
+            * parler de l'exemple de comment fonctionne une session web pour montrer que parfois on utilise des principes techniques sans les comprendre
         * vérifier systématiquement avant de commiter quelque chose
             * pas de commit de code mis en commentaire en testant
             * en commitant régulièrement, peu de code à la fois, on augmente la probabilité de voir ce qui est améliorable avant même de le commiter
