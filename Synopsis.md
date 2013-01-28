@@ -97,13 +97,14 @@
         * évoquer la pratique de la métaphore en XP
         * parler de Joda Time, en évoquant la [JSR 310](jcp.org/en/jsr/detail?id=310) probablement dans Java 8
     * Less is More
-        * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile)
+        * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile). Evoquer des principes similaires en design (apple ?)
         * __le moins de code possible, le moins de doc possible__
         * /!\ meilleur conseil à des futurs dev : comprendre chaque bout de code écrit ou maintenu
             * pas de code en trop, pas de bugs techniques (inadmissibles)
             * c'est ce qui différencie un bon développeur d'un mauvais développeur
             * veille techniques, lecture des specs techniques, curiosité permanente, pas de pré-suppositions
             * parler de l'exemple de comment fonctionne une session web pour montrer que parfois on utilise des principes techniques sans les comprendre
+            * se méfier des outils de génération (wysiwyg, etc...)
         * vérifier systématiquement avant de commiter quelque chose
             * pas de commit de code mis en commentaire en testant
             * en commitant régulièrement, peu de code à la fois, on augmente la probabilité de voir ce qui est améliorable avant même de le commiter
