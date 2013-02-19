@@ -173,7 +173,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
                 * tout ce que l'on a évoqué pour le code source (lisibilité, KISS, Less is More, utiliser des bibliothèques, ...)
                 * donc pas besoin de tout tester (exemple des getters et setters)
                 * aperçu rapide de JUnit
-                * parler des mocks et indiquer mockito
+                * parler des mocks et indiquer [mockito](http://blog.xebia.fr/2013/02/19/craftsman-recipes-happy-hour-pour-vos-tests-avec-mockito/) et powermock
         * si on ne sait pas à quoi sert un bout de code
             * creuser, creuser
             * tester la suppression si possible
