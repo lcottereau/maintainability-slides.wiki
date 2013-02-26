@@ -43,23 +43,16 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * et partout où vous irez
     * Donner [quelques exemples](https://www.inria.fr/centre/grenoble/actualites/la-fiabilite-des-systemes-devient-un-defi-majeur)
 * INTRODUCTION A LA MAINTENABILITE
-    * parler de la théorie des [3 contraintes d'un projet informatique](http://www.projectsmart.co.uk/project-management-scope-triangle.html)
-    * Bien montrer qu'en fait la qualité n'est pas fixe (plutôt un carré donc) avec une histoire où l'on parle des commerciaux (pas de décalage, moins cher) ou des utilisateurs (pas de décalage, moins cher, plus de fonctionnalités).
-    * objectifs d'un projet relativement évidents : réaliser les fonctionnalités dans le temps et le budget imparti. 
-    * qualité pas vraiment importante tant que l'objectif est atteint
-    * plus compliqué pour la maintenance 
-        * objectifs parfois divergents des objectifs projet. TODO des examples
-        * durée souvent non définie, équipe change plus, énormément d'évolutions, se repose sur le projet qui a parfois été fait par quelqu'un d'autres
-        * pour les évolutions de fonctionnalités, il y en a en général plus que de budget chaque année
-        * comment définir que la maintenance se passe bien ou non ?
+    * parler de la théorie des [3 contraintes d'un projet informatique](http://www.projectsmart.co.uk/project-management-scope-triangle.html) : compromis entre coûts, délais et fonctionnalités
+    * objectifs d'un projet très clairs : réaliser les fonctionnalités dans le délai et le budget imparti. 
+    * "qualité" pas vraiment importante tant que l'objectif est atteint et en fait, on la baisse
+    * plus compliqué pour la maintenance : comment définir si ça se passe bien ou non ?
+        * durée souvent non définie, budget souvent fixe et non suffisant pour les fonctionnalités demandées
+        * équipe change plus, énormément d'évolutions, se repose sur le projet qui a parfois été fait par quelqu'un d'autres : "qualité" devient plus importante
     * certains indicateurs peuvent aider (nombre de bugs en production, nombre de bugs en intégration)
     * la maintenabilité reste aujourd'hui un ressenti assez subjectif
         * qui peut être différent entre utilisateur, manager et développeur
         * consiste surtout à demander du budget et à faire _du mieux possible_ avec
-    * Parler d'adaptation au contexte en différenciant 
-        * le projet pilote
-        * jeu vidéos (gros besoin de performance, pas d'évolutions)
-        * le projet de gestion
     * Proposition de définition. 
         * capacité à réaliser la maintenance évolutive ou corrective
         * sur le long terme (changements d'équipes, migrations techniques, grosses évolutions, ...)
@@ -67,6 +60,10 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * 1ères informations
             * un projet réalisé de manière très rapide sera le plus souvent peu maintenable
             * certains points sont faciles, mais que d'autres ont des coûts (à court terme) et qu'il faut bien adapter au besoin
+    * Parler d'adaptation au contexte en différenciant 
+        * le projet pilote
+        * jeu vidéos (gros besoin de performance, pas d'évolutions)
+        * le projet de gestion
     * Alors pourquoi cette présentation ?
         * d'abord parce que c'est quelque chose de spécifique et compliqué (cf la longueur de l'introduction, et même pas de vrai nom !)
         * parce que la maintenance suivra toujours un projet et dure longtemps en informatique de gestion
