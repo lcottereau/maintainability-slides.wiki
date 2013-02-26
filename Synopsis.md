@@ -9,7 +9,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
 * SONDAGES
     + demander de définir la différence entre projet et maintenance
         * évoquer ou pas le TBR ?
-    + demander de définir maintenance corrective, évolutive (et un autre migration techniques ?)
+    + demander de [https://fr.wikipedia.org/wiki/Informatique définir maintenance corrective, évolutive et adaptative]
         * les définir
     + demander de définir l'informatique de gestion
         * chiffres sur le volume de projets
