@@ -98,6 +98,8 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     * Less is More
         * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile). Evoquer des principes similaires en design (apple ?)
         * __le moins de code possible, le moins de doc possible__
+            * éviter les @author, $Id:$
+            * garder les TODO, Copyright, Licenses
         * /!\ meilleur conseil à des futurs dev : comprendre chaque bout de code écrit ou maintenu
             * pas de code en trop, pas de bugs techniques (inadmissibles)
             * c'est ce qui différencie un bon développeur d'un mauvais développeur
