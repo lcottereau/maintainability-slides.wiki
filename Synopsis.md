@@ -108,7 +108,8 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * se méfier des outils de génération (wysiwyg, etc...)
         * vérifier systématiquement avant de commiter quelque chose
             * pas de commit de code mis en commentaire en testant
-            * en commitant régulièrement, peu de code à la fois, on augmente la probabilité de voir ce qui est améliorable avant même de le commiter
+            * pas de commit de code généré (risque d'incohérence, de lier à un environnement)
+            * en commitant régulièrement, peu de code à la fois, on augmente la probabilité de voir ce qui est améliorable avant même de le commiter, et on évite les commits intempestifs
         * utiliser des frameworks et bibliothèques
             + demander qui connait la différence entre frameworks et bibliothèques : si pas clair, raccord sur la curiosité permanente
             * code est déporté, mieux testé (en général)
@@ -242,7 +243,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
                 * IntelliJ (excellent mais non open source et payant), 
                 * NetBeans (moche mais maintenant semble intéressant)
                 * mais pourquoi pas vi ou emacs avec les bons plugins
-                * un projet pérenne ne devrait pas être lié à un IDE ou à une version
+                * un projet pérenne ne devrait pas être lié à un IDE ou à une version (donc pas commit des fichiers de configuration spécifiques, genre .project)
             * ne sera jamais plus utile que la maîtrise que le développeur en a. il est nécessaire d'apprendre à bien s'en servir
                 * capacités
                 * raccourcis clavier
