@@ -86,15 +86,16 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
                 * perte de connaissance en interne et incapacité à évaluer les travaux externes
                 * perte de temps à abuser les indicateurs de suivi
 * BONNES PRATIQUES ET TECHNIQUES DE DEV
-    * [KISS](http://www.redaction-technique.org/redacteur-technique/redacteur-technique/principe-de-simplicite-kiss/)
-        * dans l'archi technique globale
-        * dans le code (architecture logicielle). Ne pas faire plus que nécessaire (pas d'usine à gaz). Evoquer l'Agile.
-        * une des raisons de la réussite d'UNIX est la séparation des tâches en des programmes indépendants (chacun est plus facilement maintenable)
-        * dans les choix progiciels (plus compliqué de ne pas prévoir à long terme)
-    * [code "expressif"](http://blog.xebia.fr/2013/01/14/craftsman-recipes-de-lart-de-bien-nommer-les-concepts/) (trouver une meilleure expression ?)
-        * comparaison entre 3 codes (1 tout un bloc incompréhensible, 1 avec des noms parlants, 1 avec une fonction et une variable en plus)
-        * évoquer la pratique de la métaphore en XP
-        * parler de Joda Time, en évoquant la [JSR 310](jcp.org/en/jsr/detail?id=310) probablement dans Java 8
+    * WTF : premier problème est l'incompréhension (par un nouveau développeur ou soi-même six mois après)
+        * [KISS](http://www.redaction-technique.org/redacteur-technique/redacteur-technique/principe-de-simplicite-kiss/)
+            * dans l'archi technique globale
+            * dans le code (architecture logicielle). Ne pas faire plus que nécessaire (pas d'usine à gaz). Evoquer l'Agile.
+            * une des raisons de la réussite d'UNIX est la séparation des tâches en des programmes indépendants (chacun est plus facilement maintenable)
+            * dans les choix progiciels (plus compliqué de ne pas prévoir à long terme)
+        * [code "expressif"](http://blog.xebia.fr/2013/01/14/craftsman-recipes-de-lart-de-bien-nommer-les-concepts/) (trouver une meilleure expression ?)
+            * comparaison entre 3 codes (1 tout un bloc incompréhensible, 1 avec des noms parlants, 1 avec une fonction et une variable en plus)
+            * parler de Joda Time, en évoquant la [JSR 310](jcp.org/en/jsr/detail?id=310) probablement dans 
+            * évoquer la pratique de la métaphore en XPJava 8
     * Less is More
         * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile). Evoquer des principes similaires en design (apple ?)
         * __le moins de code possible, le moins de doc possible__
