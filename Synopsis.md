@@ -130,33 +130,33 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * [DRY - don't WET (write everything twice)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
             * "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system." - The Pragmatic Programmer
         * convention over configuration (allusion à maven, documentation, choix des bibliothèques et frameworks exactement adaptés)
-        * "your code is your documentation" (citation de quelqu'un ?). Y compris les tests
-            * ne pas oublier que c'est le code le patrimoine et la valeur de l'entreprise qui fait du développement
-            * en cas d'absence de documentation ou d'incohérence, on creuse dans le code pour savoir ce qui est fait
-            * les sources d'information existantes _automatiques_
-                * parcours du code source
-                * javadoc dans code source et tests
-                * historique des problèmes, incidents, évolutions fonctionnelles, choix d'architecture
-                * description et commentaires dans gestionnaire de tickets
-                * commentaires de commit dans gestionnaire de source
-                * idéalement, des liens entre ces infrastructures
-            * dans la vraie vie, les documentations non automatiques sont rarement bien mises à jour (très cher)
-            * pas de documents word énormes. 
-            * plutôt des choses faciles à mettre à jour, simples et petites
-                * éditeur en ligne de github
-                * wikis dans les forges logicielles
-                * évoquer [readme un fichier nommé désir](http://www.paris-web.fr/2012/conferences/readme-un-fichier-nomme-plaisir.php)
-            * pour des informations temporaires, comme des TODO 
-                * dans le gestionnaire de tickets
-                * éventuellement dans le code (mais pas trop). Outils peuvent lister les lignes commençant par _TODO_
-            * Ce qu'il est bon d'avoir
-                * un point d'entrée pour un nouveau participant (dev, utilisateur, management)
-                * description fonctionnelle haut niveau (à adapter en fonction de la cible et du besoin)
-                * description technique haut niveau
-                * changelog ou historique des choix techniques (plus de détails si souhaité car informations pérennes)
-                * ce qui ne rentre pas ailleurs
-        * tempérer le discours. Il faut garder l'expressivité
+       * tempérer le discours. Il faut garder l'expressivité
             * exemple de code trop raccourci avec des if
+    * "your code is your documentation". Y compris les tests
+        * ne pas oublier que c'est le code le patrimoine et la valeur de l'entreprise qui fait du développement
+        * en cas d'absence de documentation ou d'incohérence, on creuse dans le code pour savoir ce qui est fait
+        * les sources d'information existantes _automatiques_
+            * parcours du code source
+            * javadoc dans code source et tests
+            * historique des problèmes, incidents, évolutions fonctionnelles, choix d'architecture
+            * description et commentaires dans gestionnaire de tickets
+            * commentaires de commit dans gestionnaire de source
+            * idéalement, des liens entre ces infrastructures
+        * dans la vraie vie, les documentations non automatiques sont rarement bien mises à jour (très cher)
+        * pas de documents word énormes. 
+        * plutôt des choses faciles à mettre à jour, simples et petites
+            * éditeur en ligne de github
+            * wikis dans les forges logicielles
+            * évoquer [readme un fichier nommé désir](http://www.paris-web.fr/2012/conferences/readme-un-fichier-nomme-plaisir.php)
+        * pour des informations temporaires, comme des TODO 
+            * dans le gestionnaire de tickets
+            * éventuellement dans le code (mais pas trop). Outils peuvent lister les lignes commençant par _TODO_
+        * Ce qu'il est bon d'avoir
+            * un point d'entrée pour un nouveau participant (dev, utilisateur, management)
+            * description fonctionnelle haut niveau (à adapter en fonction de la cible et du besoin)
+            * description technique haut niveau
+            * changelog ou historique des choix techniques (plus de détails si souhaité car informations pérennes)
+            * ce qui ne rentre pas ailleurs
     * Refactoring et nettoyage permanent
         * évoquer la difficulté (rappel au scenario catastrophe ?). 
             * Responsabilité mal valorisée aujourd'hui du développeur. 
