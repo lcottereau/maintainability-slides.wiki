@@ -112,15 +112,16 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * en commitant régulièrement, peu de code à la fois, on augmente la probabilité de voir ce qui est améliorable avant même de le commiter, et on évite les commits intempestifs
         * utiliser des frameworks et bibliothèques
             + demander qui connait la différence entre frameworks et bibliothèques : si pas clair, raccord sur la curiosité permanente
-            * code est déporté, mieux testé (en général)
             * permet de se concentrer sur la valeur ajoutée. Exemples :
                 * pour l'info de gestion, c'est le métier qui est la valeur, pas l'affichage des pages. Donc utilisation de frameworks et bibliothèques pour l'affichage (Play 2, Spring MVC, JSF)
                 * pour une application de blog, c'est la gestion des articles qui est la valeur. Donc externaliser la connexion, l'infra d'exploitation.
                 * pour un jeu vidéo, on va probablement passer du temps sur le moteur graphique ou l'IA car c'est l'élément différenciateur.
                 * Des choses sont à la marge (ergo sur info de gestion, commentaires pour blog, moteur graphique suivant le jeu). Dans ce cas-là, c'est un choix. Pages auto ou Pages spécifiques. Code pour les commentaires ou externalisation.
-            * attention malgré tout à ce qu'il soit propre, documenté, testé avec une communauté afin qu'il n'amène pas plus de problème qu'il n'en résoud.
-            * éviter d'écraser une mouche avec une enclume et un marteau. Pas trop d'inutile, pas d'usine pour des choses simples. 
-            * jugement qui vient avec l'expérience. Il faut sans arrêt se poser la question (cf bon développeur)
+            * code est déporté, mieux testé (en général)
+            * critères de choix
+               * attention malgré tout à ce qu'il soit propre, documenté, testé avec une communauté afin qu'il n'amène pas plus de problème qu'il n'en résoud.
+               * éviter d'écraser une mouche avec une enclume et un marteau. Pas trop d'inutile, pas d'usine pour des choses simples. 
+               * jugement qui vient avec l'expérience. Il faut sans arrêt se poser la question (cf bon développeur)
             * une fois le choix fait, prendre le temps de le maîtriser pour une efficacité optimale.
         * petite pépite : Lombok
             * expliquer le principe (parler des beans en injection de dépendance Spring/J2EE CDI)
