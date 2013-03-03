@@ -205,6 +205,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * en cas de reprise, il faut élaborer une stratégie de choix. Sonar aide en disant ce qui est dangereux, le développeur peut voir ce qui est facile/cher à faire.
         * Si message compris et accepté, essayer de le faire disparaître (sans empêcher les nouveaux messages)
         * Si pas possible, documenter pour les prochains mainteneurs ou pour soi dans quelques mois.
+        * Toujours prendre en compte : TODO, ticket, suppression de l'alerte, documentation, ...
 * ENVIRONNEMENTS
     * Viser une portabilité complète du binaire
         * un package identique qui marche partout sans modification
