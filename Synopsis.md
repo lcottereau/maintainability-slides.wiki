@@ -389,6 +389,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * le développement de la culture des [artisans codeur](http://training.xebia.fr/formations-java-jee/formation-tdd-software-craftsmanship.html)
 
 A caser :
+* règles partagées de formattage et imports (peut être automatisé par IDE ou hooks git)
 * l'objectif de la présentation (évoquer sans trop de détails, donner des pistes de réflexion et de travail, ...)
 * la métaphore de l'écologie
 * des petits sondages (qu'est-ce que la maintenabilité, qui a fait de la maintenance en stage/apprentissage, ...) avec idéalement des statistiques réelles pour les résultats
