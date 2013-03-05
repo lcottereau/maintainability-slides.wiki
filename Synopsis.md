@@ -240,6 +240,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
                 * compilation automatique
                 * des tests et vérifications intégrées et lancées en tâche de fond
                 * des raccourcis pour le refactoring et les tests unitaires sont utiles
+                * automatisation des règles de codage
             * suggestions : 
                 * Eclipse (très lourd mais versatile), 
                 * IntelliJ (excellent mais non open source et payant), 
