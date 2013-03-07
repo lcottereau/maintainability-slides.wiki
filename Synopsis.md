@@ -172,7 +172,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * Bonnes pratiques
                 * limiter les recouvrements entre les différents types de tests
                 * tout ce que l'on a évoqué pour le code source (lisibilité, KISS, Less is More, utiliser des bibliothèques, ...)
-                * donc pas besoin de tout tester (exemple des getters et setters)
+                * [donc pas besoin de tout tester](http://blog.8thlight.com/uncle-bob/2013/03/06/ThePragmaticsOfTDD.html) (exemple des getters et setters)
                 * aperçu rapide de JUnit
                 * parler des mocks et indiquer [mockito](http://blog.xebia.fr/2013/02/19/craftsman-recipes-happy-hour-pour-vos-tests-avec-mockito/) et powermock
         * si on ne sait pas à quoi sert un bout de code
