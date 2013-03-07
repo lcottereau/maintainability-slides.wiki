@@ -1,6 +1,6 @@
 Voir [les proposition d'exercices](Exercices) avec les élèves.
 
-* PRESENTATION
+* PRÉSENTATION
     * expérience professionnelle dans le développement et le management d'équipes de développeurs
         * entreprises
         * technologies
