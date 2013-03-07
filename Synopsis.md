@@ -217,7 +217,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * d'autres ?
     * environnement de production
     * environnement local
-        * maximum doit être fait dessus si c'est possible (suivant l'infrastructure)
+        * maximum doit être fait dessus si c'est possible (suivant l'infrastructure). Parler des tests fonctionnels ?
     * environnement d'intégration 
         * le plus proche de la production 
         * pour des tests en conditions réelles, reproduction d'incidents de production, tests de charge pertinents (mais pas idéaux)
