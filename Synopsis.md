@@ -258,6 +258,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * gestionnaire de construction
                 * prépackagé pour jar et war et extensible
                 * différenciation entre les version SNAPSHOT et finales
+            * nombreux plugins
     1. Echange avec les autres développeurs ou membres projet : **Site web du code source**
         * pas d'authentification ou alors facile pour tous (SSO d'entreprise par exemple)
         * suggestions : webgit inclus avec git
