@@ -244,7 +244,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * suggestions : 
                 * Eclipse (très lourd mais versatile), 
                 * IntelliJ (excellent mais non open source et payant), 
-                * NetBeans (moche mais maintenant semble intéressant)
+                * NetBeans (moche mais maintenant semble intéressant, pour J2EE en particulier)
                 * mais pourquoi pas vi ou emacs avec les bons plugins
                 * un projet pérenne ne devrait pas être lié à un IDE ou à une version (donc pas commit des fichiers de configuration spécifiques, genre .project)
             * ne sera jamais plus utile que la maîtrise que le développeur en a. il est nécessaire d'apprendre à bien s'en servir
