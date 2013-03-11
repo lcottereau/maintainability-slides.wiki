@@ -1,256 +1,40 @@
 Voir [les proposition d'exercices](Exercices) avec les élèves.
 
-* PRÉSENTATION
-    * expérience professionnelle dans le développement et le management d'équipes de développeurs
-        * entreprises
-        * technologies
-        * projets plutôt petits (1 à 5 personnes sur 6 mois max) et maintenances associées
-    * insister sur le fait que ce condensé est lié à mon expérience et *doit* être analysé, questionné et remis en cause régulièrement
-* SONDAGES
-    + demander de définir la différence entre projet et maintenance
-        * évoquer ou pas le TBR ?
-    + demander de [définir maintenance corrective, évolutive et adaptative](https://fr.wikipedia.org/wiki/Informatique)
-        * les définir
-    + demander de définir l'informatique de gestion
-        * chiffres sur le volume de projets
-        * des points particulièrement importants (métier complexe, ergonomie, nombreux projets en parallèle)
-        * des points parfois moins critiques (architectures classiques, performance moins importante)
-    + qu'est-ce que la maintenabilité pour vous ? Noter les propositions dans un coin
-* SCENARIO CATASTROPHE : mauvaise maintenabilité
-    * arrivée dans l'entreprise, reprise en maintenance d'une application relativement simple
-        * voir si on prend l'exemple de DosRap ou plutôt un exemple bidon
-    * correction d'un bug bloquant simple et livraison (rappel qu'il y a des coûts associés)
-        * email ou coup de fil lapidaire
-        * comprend pas, besoin de le recontacter
-        * après 2-3 heures, on se rend compte que ça marche comme ça devrait. 
-            * La doc n'avait pas été mise à jour suite à une évolution
-            * Le code est très complexe (code inutile qu'on hésite à enlever parce que impacts non maîtrisés, algorithmes complexes, noms de variables bizarres)
-        * création d'un ticket d'évolution qui sera fait à un autre moment
-        * dans le processus, on se rend compte d'un autre bug
-        * correction
-        * tests (1 jour car application simple)
-        * livraison (1 jours car application simple)
-    * arrivée d'un autre bug lié à une duplication du code précedent -> correction de tout et relivraison (ou batterie de tests quand on a cette phase)
-        * bug trouvé et corrigé rapidement car en tête
-        * mais retests et relivraison
-    * régression fonctionnelle lié à une toute petite modif dans le code dupliqué pour un cas, non vu
-        * ressenti utilisateur (régressions sont très mauvaises de ce point de vue-là)
-        * correction assez longue (long de comprendre qu'on a fait une erreur avant)
-        * retests et relivraison (plus gâchis précédent)
-    * Conclure sur le fait que c'est la vraie vie de développeur
-        * ici à mon arrivée dans une entreprise
-        * mais aussi partout où je suis allé
-        * et partout où vous irez
-    * Donner [quelques exemples](https://www.inria.fr/centre/grenoble/actualites/la-fiabilite-des-systemes-devient-un-defi-majeur)
-* INTRODUCTION A LA MAINTENABILITE
-    * parler de la théorie des [3 contraintes d'un projet informatique](http://www.projectsmart.co.uk/project-management-scope-triangle.html) : compromis entre coûts, délais et fonctionnalités
-    * objectifs d'un projet très clairs : réaliser les fonctionnalités dans le délai et le budget imparti. 
-    * "qualité" pas vraiment importante tant que l'objectif est atteint et en fait, on la baisse
-    * plus compliqué pour la maintenance : comment définir si ça se passe bien ou non ?
-        * durée souvent non définie, budget souvent fixe et non suffisant pour les fonctionnalités demandées
-        * équipe change plus, énormément d'évolutions, se repose sur le projet qui a parfois été fait par quelqu'un d'autres : "qualité" devient plus importante
-    * certains indicateurs peuvent aider (nombre de bugs en production, nombre de bugs en intégration)
-    * la maintenabilité reste aujourd'hui un ressenti assez subjectif
-        * qui peut être différent entre utilisateur, manager et développeur
-        * consiste surtout à demander du budget et à faire _du mieux possible_ avec
-    * Proposition de définition. 
-        * capacité à réaliser la maintenance évolutive ou corrective
-        * sur le long terme (changements d'équipes, migrations techniques, grosses évolutions, ...)
-        * moins il y a de bugs, moins c'est cher (au sens large) de faire une évolution, plus la maintenabilité de l'application est haute
-        * 1ères informations
-            * un projet réalisé de manière très rapide sera le plus souvent peu maintenable
-            * certains points sont faciles, mais que d'autres ont des coûts (à court terme) et qu'il faut bien adapter au besoin
-    * Parler d'adaptation au contexte en différenciant 
-        * le projet pilote
-        * jeu vidéos (gros besoin de performance, pas d'évolutions)
-        * le projet de gestion
-    * Alors pourquoi cette présentation ?
-        * d'abord parce que c'est quelque chose de spécifique et compliqué (cf la longueur de l'introduction, et même pas de vrai nom !)
-        * parce que la maintenance suivra toujours un projet et dure longtemps en informatique de gestion
-            * le sytème de génération du site web du Senat en place depuis 1989 (quasiment tout est changé)
-            * les sytèmes de gestion de la paie peuvent durer plus de 25 ans (avec beaucoup d'évolutions)
-            * "programmers are constantly in maintenance mode." -  The Pragmatic Programmer: From Journeyman to Master, de Andrew Hunt et David Thomas 
-        * parce que le coût de la maintenance (et donc le travail disponible) est très important : chiffres ?
-        * parce qu'il y a des outils qui commencent à se développer pour aider à la maintenabilité
-        * parce que ces outils feront de vous de meilleurs développeurs dans toutes les situations
-    * Ce que l'on va voir
-        * particulièrement pour l'informatique de gestion
-        * des bonnes pratiques de développement
-        * des outils (usine de développement)
-        * un indicateur d'évaluation de la maintenabilité
-    * Ce que l'on ne verra pas en détail : 
-        * éléments organisationnels qui peuvent aider 
-            * si vous êtes un jour responsables d'équipes de développeurs
-            * avoir des équipes qui font du projet ET de la maintenance
-            * avoir des développeurs en interne, ce qui limite les dérives de l'externalisation
-                * perte de connaissance en interne et incapacité à évaluer les travaux externes
-                * perte de temps à abuser les indicateurs de suivi
-* BONNES PRATIQUES ET TECHNIQUES DE DEV
-    * WTF : premier problème est l'incompréhension (par un nouveau développeur ou soi-même six mois après)
-        * [KISS](http://www.redaction-technique.org/redacteur-technique/redacteur-technique/principe-de-simplicite-kiss/)
-            * dans l'archi technique globale
-            * dans le code (architecture logicielle). Ne pas faire plus que nécessaire (pas d'usine à gaz). Evoquer l'Agile.
-            * une des raisons de la réussite d'UNIX est la séparation des tâches en des programmes indépendants (chacun est plus facilement maintenable)
-            * dans les choix progiciels (plus compliqué de ne pas prévoir à long terme)
-        * [code "expressif"](http://blog.xebia.fr/2013/01/14/craftsman-recipes-de-lart-de-bien-nommer-les-concepts/) (trouver une meilleure expression ?)
-            * comparaison entre 3 codes (1 tout un bloc incompréhensible, 1 avec des noms parlants, 1 avec une fonction et une variable en plus)
-            * parler de Joda Time, en évoquant la [JSR 310](jcp.org/en/jsr/detail?id=310) probablement dans 
-            * évoquer la pratique de la métaphore en XPJava 8
-    * Less is More
-        * moins il y a de fonctionnalités, moins il y a de code (essayer de ne faire que le nécessaire, cf Agile). Evoquer des principes similaires en design (apple ?)
-        * /!\ meilleur conseil à des futurs dev : comprendre chaque bout de code écrit ou maintenu
-            * pas de code en trop, pas de bugs techniques (inadmissibles)
-            * c'est ce qui différencie un bon développeur d'un mauvais développeur
-            * veille techniques, lecture des specs techniques, curiosité permanente, pas de pré-suppositions
-            * parler de l'exemple de comment fonctionne une session web pour montrer que parfois on utilise des principes techniques sans les comprendre
-            * se méfier des outils de génération (wysiwyg, etc...)
-        * vérifier systématiquement avant de commiter quelque chose
-            * éviter les @author, $Id:$
-            * garder les TODO, Copyright, Licenses
-            * pas de commit de code mis en commentaire en testant
-            * pas de commit de code généré (risque d'incohérence, de lier à un environnement)
-            * en commitant régulièrement, peu de code à la fois, on augmente la probabilité de voir ce qui est améliorable avant même de le commiter, et on évite les commits intempestifs
-        * utiliser des frameworks et bibliothèques
-            + demander qui connait la différence entre frameworks et bibliothèques : si pas clair, raccord sur la curiosité permanente
-            * permet de se concentrer sur la valeur ajoutée. Exemples :
-                * pour l'info de gestion, c'est le métier qui est la valeur, pas l'affichage des pages. Donc utilisation de frameworks et bibliothèques pour l'affichage (Play 2, Spring MVC, JSF)
-                * pour une application de blog, c'est la gestion des articles qui est la valeur. Donc externaliser la connexion, l'infra d'exploitation.
-                * pour un jeu vidéo, on va probablement passer du temps sur le moteur graphique ou l'IA car c'est l'élément différenciateur.
-                * Des choses sont à la marge (ergo sur info de gestion, commentaires pour blog, moteur graphique suivant le jeu). Dans ce cas-là, c'est un choix. Pages auto ou Pages spécifiques. Code pour les commentaires ou externalisation.
-            * code est déporté, mieux testé (en général)
-            * critères de choix
-               * attention malgré tout à ce qu'il soit propre, documenté, testé avec une communauté afin qu'il n'amène pas plus de problème qu'il n'en résoud.
-               * éviter d'écraser une mouche avec une enclume et un marteau. Pas trop d'inutile, pas d'usine pour des choses simples. 
-               * jugement qui vient avec l'expérience. Il faut sans arrêt se poser la question (cf bon développeur)
-            * une fois le choix fait, prendre le temps de le maîtriser pour une efficacité optimale.
-        * petite pépite : Lombok
-            * expliquer le principe (parler des beans en injection de dépendance Spring/J2EE CDI)
-            * une démo avec du code (avant après sur le site, peut-être aussi avec des beans métier)
-            * évoquer les difficultés (éditeurs, debug, ...) comme avec les techniques AOP
-        * [DRY - don't WET (write everything twice)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
-            * "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system." - The Pragmatic Programmer
-        * convention over configuration (allusion à maven, documentation, choix des bibliothèques et frameworks exactement adaptés)
-       * tempérer le discours. Il faut garder l'expressivité
-            * exemple de code trop raccourci avec des if
-    * "your code is your documentation". Y compris les tests
-        * ne pas oublier que c'est le code le patrimoine et la valeur de l'entreprise qui fait du développement
-        * en cas d'absence de documentation ou d'incohérence, on creuse dans le code pour savoir ce qui est fait
-        * les sources d'information existantes _automatiques_
-            * parcours du code source
-            * javadoc dans code source et tests
-            * historique des problèmes, incidents, évolutions fonctionnelles, choix d'architecture
-            * description et commentaires dans gestionnaire de tickets
-            * commentaires de commit dans gestionnaire de source
-            * idéalement, des liens entre ces infrastructures
-        * dans la vraie vie, les documentations non automatiques sont rarement bien mises à jour (très cher)
-        * pas de documents word énormes. 
-        * plutôt des choses faciles à mettre à jour, simples et petites
-            * éditeur en ligne de github
-            * wikis dans les forges logicielles
-            * évoquer [readme un fichier nommé désir](http://www.paris-web.fr/2012/conferences/readme-un-fichier-nomme-plaisir.php)
-        * pour des informations temporaires, comme des TODO 
-            * dans le gestionnaire de tickets
-            * éventuellement dans le code (mais pas trop). Outils peuvent lister les lignes commençant par _TODO_
-        * Ce qu'il est bon d'avoir
-            * un point d'entrée pour un nouveau participant (dev, utilisateur, management)
-            * description fonctionnelle haut niveau (à adapter en fonction de la cible et du besoin)
-            * description technique haut niveau
-            * changelog ou historique des choix techniques (plus de détails si souhaité car informations pérennes)
-            * ce qui ne rentre pas ailleurs
-    * Refactoring et nettoyage permanent
-        * évoquer la difficulté (rappel au scenario catastrophe ?). 
-            * Responsabilité mal valorisée aujourd'hui du développeur. 
-            * Important pour votre karma de _bon_ développeur. Est toujours récompensé (au moins par vos pairs)
-        * Element primordial : les tests automatisés
-            * définition générale des tests automatisés
-            * Bien comprendre que c'est une très importante part du code source qui n'est pas l'applicatif
-            * pourcentage d'un projet passé sur les tests pour comprendre l'intérêt d'automatiser
-            * Plusieurs types de tests : unitaires, intégration, fonctionnels (graphique pour montrer les chevauchements)
-            * Facilité de refactoring en limitant les risques de régression fonctionnelle
-            * Permet de détecter le code inutile : suppression des tests inutiles et couverture des tests
-            * la pratique du TDD aide à n'écrire que le code nécessaire
-            * Bonnes pratiques
-                * limiter les recouvrements entre les différents types de tests
-                * tout ce que l'on a évoqué pour le code source (lisibilité, KISS, Less is More, utiliser des bibliothèques, ...)
-                * [donc pas besoin de tout tester](http://blog.8thlight.com/uncle-bob/2013/03/06/ThePragmaticsOfTDD.html) (exemple des getters et setters)
-                * aperçu rapide de JUnit
-                * parler des mocks et indiquer [mockito](http://blog.xebia.fr/2013/02/19/craftsman-recipes-happy-hour-pour-vos-tests-avec-mockito/) et powermock
-        * si on ne sait pas à quoi sert un bout de code
-            * creuser, creuser
-            * tester la suppression si possible
-            * très peu de cas où il est pertinent sur le long terme de garder le code non compris : le supprimer (avec éventuellement des communications, des avertissements)
-    * Utiliser toutes les informations disponibles
-        * message du compilateur 
-        * certains éditeurs (exemple pour les variables non utilisées)
-        * logs (serveurs, framework, bibliothèques, applicatifs)
-        * plateformes de suivi qualité
-            * suivi d'un certain nombre d'indicateurs qualité (capture d'écran sonar)
-                * complexité (cyclomatique?) : utile globalement mais il peut être normal d'avoir du code complexe
-                * taux de couverture des tests
-                    * peut-être acceptable de ne pas être à 100% si c'est le code métier important qui est testé
-                    * la tendance en ce moment est plutôt de considérer qu'il est intéressant de couvrir le code à 100% (si du code n'a pas besoin d'être testé, pas de valeur ajoutée, peut-être faut-il le supprimer, cf Lombok)
-                * couverture javadoc sur les API publiques (attention, cela ne vérifie pas la pertinence)
-                * ...
-            * pour le développeur, pour l'équipe, pour le management
-            * attention à ne l'utiliser que comme aide à contextualiser. 100% cache un projet extrêmement simple ou alors des mauvais choix
-                * commentaire _ceci est un commentaire_ (cela arrive dans le cadre d'externalisations)
-                * pas d'accesseurs lorsque l'on utilise lombok : normal
-                * lorsque l'on étend des classes de bibliothèques, des erreurs sur les signatures originelles ne peuvent pas être corrigées.
-                * désactiver les règles peut parfois être utiles, mais seulement si jamais nécessaire
-            * un point plus utile que la note instantanée est l'évolution. 
-                * Certaines entreprises comme la RATP contractualisent parfois cette évolution pour la maintenance.
-            * dette technique contractualisée (TODO) 
-        * ne rien laisser passer sans comprendre : "ce qui est facile en informatique, c'est qu'il y a __toujours__ une explication rationnelle"
-        * traiter au fur et à mesure au risque de se faire dépasser (cf la théorie de la fenêtre brisée à NY), quel que soit l'environnement
-            * en cas de reprise, il faut élaborer une stratégie de choix. Sonar aide en disant ce qui est dangereux, le développeur peut voir ce qui est facile/cher à faire.
-        * Si message compris et accepté, essayer de le faire disparaître (sans empêcher les nouveaux messages) : @SuppressWarnings, configuration du générateur du message
-        * Si pas possible, documenter pour les prochains mainteneurs ou pour soi dans quelques mois.
-        * Toujours prendre en compte : TODO, ticket, suppression de l'alerte, documentation, ...
-* ENVIRONNEMENTS
-    * Viser une portabilité complète du binaire
-        * un package identique qui marche partout sans modification
-        * des fichiers de configuration, par exemple à des emplacements "connus". Différencier la configuration applicative et la configuration liée à l'environnement (donner des exemples)
-        * limiter les risques pour le passage en production
-        * partage complet et simple pour toute l'entreprise 
-        * si pas adapté ou pas possible, il faut en tout cas automatiser un maximum
-            * filtres maven (mais mots de passe doivent être connus du développeur et compliquer à configurer, puis disponibles ensuite dans le package)
-            * d'autres ?
-    * environnement de production
-    * environnement local
-        * maximum doit être fait dessus si c'est possible (suivant l'infrastructure). Parler des tests fonctionnels ?
-    * environnement d'intégration 
-        * le plus proche de la production 
-        * pour des tests en conditions réelles, reproduction d'incidents de production, tests de charge pertinents (mais pas idéaux)
-        * faire plus de tests sur cet environnement si le contexte infra est très différent entre production et local
-    * à adapter évidemment au contexte
-        * parfois un environnement de pré-production, exactement identique à la production
-        * parfois plusieurs environnements d'intégration
+# PRÉSENTATION
+# INTRODUCTION A LA MAINTENABILITE
+# 5 BONNES PRATIQUES
+## #WTF (incompréhension)
+## Less is More
+## Your code is your documentation)
+## Remaniement et nettoyage permanent
+## Utiliser toutes les informations disponibles
 * [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/)
-    1. Un nouveau bug à gérer : **Suivi des tickets**
-        * sert à la fois pour les bugs et les évolutions
+    1. Suivi des tickets
+        * à la fois pour les bugs et les évolutions
         * pas de documentation énorme donc nécessité de tout suivre, même petits bugs rapides à corriger
         * réfléchir à qui saisit, administre et voit les tickets (problèmatiques d'efficacité, de conservation de l'historique, de compréhension _téléphone arabe_)
+        * en agile, la saisie est un peu différente (user stories)
         * suggestions
             * bugzilla (compliqué mais complet et pérenne)
             * mantis (plus apprécié des utilisateurs et grosse communauté)
             * suivi des tickets intégrés (en général très simples) : github, gitlab, trac, jira
-    1. Développement : **Poste utilisateur**
-        * Editeur de code source
+    1. Poste utilisateur
+        1. Editeur de code source
             * ce que vous pouvez rechercher
                 * compilation automatique
                 * des tests et vérifications intégrées et lancées en tâche de fond
                 * des raccourcis pour le refactoring et les tests unitaires sont utiles
                 * automatisation des règles de codage
-            * suggestions : 
-                * Eclipse (très lourd mais versatile), 
-                * IntelliJ (excellent mais non open source et payant), 
+            * suggestions :
+                * Eclipse (très lourd mais versatile),
+                * IntelliJ (excellent mais non open source et payant),
                 * NetBeans (moche mais maintenant semble intéressant, pour J2EE en particulier)
                 * mais pourquoi pas vi ou emacs avec les bons plugins
                 * un projet pérenne ne devrait pas être lié à un IDE ou à une version (donc pas commit des fichiers de configuration spécifiques, genre .project)
             * ne sera jamais plus utile que la maîtrise que le développeur en a. il est nécessaire d'apprendre à bien s'en servir
                 * capacités
                 * raccourcis clavier
-        * [Maven](https://maven.apache.org/guides/getting-started/index.html)
+        1. [Maven](https://maven.apache.org/guides/getting-started/index.html) : bonnes pratiques de gestion de projet
             * gestionnaire de dépendances
             * ensemble de bonnes pratiques _gratuites_ : convention over configuration
                 * organisation des répertoires
@@ -259,10 +43,11 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
                 * prépackagé pour jar et war et extensible
                 * différenciation entre les version SNAPSHOT et finales
             * nombreux plugins
-    1. Echange avec les autres développeurs ou membres projet : **Site web du code source**
+    1. Site web du code source
+        * Echange avec les autres développeurs ou membres projet
         * pas d'authentification ou alors facile pour tous (SSO d'entreprise par exemple)
         * suggestions : webgit inclus avec git
-    1. Sauvegarde et partage des changements du code : **Gestion des sources**
+    1. Gestion des sources
         * sauvegarde, historique, partage
         * TODO parler des branches et des tags
         * TODO parler des hookups git
@@ -272,17 +57,19 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * Subversion mieux que CVS (support, changements atomiques) mais pas terrible
             * Les gestionnaires distribués sont à privilégier, git en particulier (svn est sur github !)
             * histoire rapide de git : pas mal de support aujourd'hui, github, pérennité
-    1. __Revue de code__
+    1. Revue de code
         * parfois a priori (par exemple Google, avec un nombre de validations dépendant de la criticité du projet)
         * parfois a posteriori (suivi d'un développeur junior ou d'un stagiaire par un senior à moindre coût)
         * objectifs assez similaire au pair programming mais plus facile à mettre en place et différemment efficace
             * moins de communication et de partage
             * meilleure validation effective de la maintenabilité long terme
-    1. Pour documenter ce qui n'est pas documentable dans le code : __Documentation__
+    1. Documentation
+        * Pour documenter ce qui n'est pas documentable dans le code
         * suggestions :
             * wiki autonome : le wiki d'entreprise (habitude pour les utilisateurs)
             * wiki intégré : github, trac, gitlab
-    1. Vérifier en permanence la compilation et l'ensemble des tests : **Intégration continue**
+    1. Intégration continue
+        * Vérifier en permanence la compilation et l'ensemble des tests
         * différentes stratégies de lancement (au commit, régulier)
             * en fonction du besoin de réactivité, du nombre de commits, des durées de compilation et de tests
             * stratégies mixtes possibles si build trop long
@@ -293,7 +80,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * hudson/jenkins : opensource, largement utilisé, nombreux plugins et langages mais pas très user-friendly
             * cruise control
             * closed source : atlassian bamboo, jetbrains teamcity, microsoft Team Foundation Servre
-    1. __Dépôt de binaires__
+    1. Dépôt de binaires
         * pour rendre disponible des packages binaires projet à tous
             * pas besoin d'avoir les sources pour installer en production
             * partage des bibliothèques utilitaires développées de manière centralisée
@@ -302,30 +89,13 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * suggestions
             * apache nexus : open source, grosse communauté, simple
             * un autre TODO ?
-    1. __Tests d'intégration et mise en production__
+    1. Tests d'intégration et mise en production
         * intégration/[déploiement](http://blog.octo.com/continuous-deployment/)/... continu : TODO
         * évoquer le mouvement DevOps, récent mais appelé à un grand avenir
         * profite grandement des préceptes décrits ici : automatisation, indépendance aux environnements
-    1. __Suivi de la qualité__ de l'ensemble du patrimoine applicatif
-        * suggestions
-            * Sonar est globalement seul sur le marché et très simple d'utilisation avec un serveur d't et maven
-            * évoquer des produits comme CAST mais fermé, très cher et complexe à utiliser
-            * évoquer des outils comme Opquast qui valident la qualité du produit final et pas du code permettant de l'obtenir
-    * critères de choix
-        * fonctionnalités. Attention à ne prêter attention qu'à ce qui est nécessaire
-        * interconnexion entre les briques de l'usine
-            1. exemple d'un commentaire de commit sur github contenant _fixes #12 /cc @toto_) TODO
-            1. le ticket 12 a un commentaire de plus avec le message et un lien vers la page du commit
-            1. le ticket 12 est résolu
-            1. le développeur @toto est prévenu par mail
-            1. le message de commit sur le site a un lien direct vers le ticket
-        * communauté et implantation en entreprise
-        * connaissance en interne (par les administrateurs système, par les utilisateurs)
-        * facilité d'utilisation et documentation
-        * ne pas oublier la capacité à changer d'outil (valable pour tout choix progiciel). 
-            * Pour certains outils (vcs), il faut pouvoir garder l'historique
+    1. Suivi de la qualité de l'ensemble du patrimoine applicatif
     * stratégie de mise en place
-        * peut-être lourd à gérer et à maintenir. 
+        * peut-être lourd à gérer et à maintenir.
             * Bien savoir ce qu'on en attend et le partager avec la direction.
             * utile uniquement si c'est vraiment utilisé
         * sauf si stratégie d'entreprise, mieux vaut y aller graduellement
@@ -338,9 +108,26 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     * un code plus clair et compréhensible
     * documentation plus à jour (wiki, tests)
     * pas de crainte de modifier et outils : pas de code mort
-    * tests unitaires limitent les risques de régression fonctionnelle 
+    * tests unitaires limitent les risques de régression fonctionnelle
     * n'empêche pas de faire n'importe quoi, mais aide grandement le développeur.
 * MISE EN PRATIQUE (différentes possibilités)
+* INDICATEURS QUALITE
+    * suivi d'un certain nombre d'indicateurs qualité (capture d'écran sonar)
+        * complexité (cyclomatique?) : utile globalement mais il peut être normal d'avoir du code complexe
+        * taux de couverture des tests
+            * peut-être acceptable de ne pas être à 100% si c'est le code métier important qui est testé
+            * la tendance en ce moment est plutôt de considérer qu'il est intéressant de couvrir le code à 100% (si du code n'a pas besoin d'être testé, pas de valeur ajoutée, peut-être faut-il le supprimer, cf Lombok)
+        * couverture javadoc sur les API publiques (attention, cela ne vérifie pas la pertinence)
+        * ...
+    * pour le développeur, pour l'équipe, pour le management
+    * attention à ne l'utiliser que comme aide à contextualiser. 100% cache un projet extrêmement simple ou alors des mauvais choix
+        * commentaire _ceci est un commentaire_ (cela arrive dans le cadre d'externalisations)
+        * pas d'accesseurs lorsque l'on utilise lombok : normal
+        * lorsque l'on étend des classes de bibliothèques, des erreurs sur les signatures originelles ne peuvent pas être corrigées.
+        * désactiver les règles peut parfois être utiles, mais seulement si jamais nécessaire
+    * un point plus utile que la note instantanée est l'évolution.
+        * Certaines entreprises comme la RATP contractualisent parfois cette évolution pour la maintenance.
+    * dette technique contractualisée (TODO)
     * expliquer les premières étapes de reprise en maintenance
         1. lister et récupérer l'ensemble des contenus : code source, documentation, URLs, ...
         1. lire la documentation de démarrage si elle existe
@@ -355,7 +142,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * packaging indépendant de l'environnement
             * mise en place d'un processus d'amélioration continue de la qualité
         1. Point d'étape avec le management et les utilisateurs
-            * Formalisation orale ou contractuelle du mode de fonctionnement 
+            * Formalisation orale ou contractuelle du mode de fonctionnement
         1. Prise en charge du premier ticket
         * Lors de l'ensemble de ces étapes, il faut noter toutes les questions qui viennent à l'esprit
             * cette étape est très utile car c'est un tests grandeur nature. Elle doit être répétée à chaque arrivée dans l'équipe
@@ -415,7 +202,7 @@ Ne sera probablement pas décrit (ou alors si on a du temps en plus):
     * par les manageurs
         * Politiquement, pour les managers, un projet est plus porteur que la maintenance
     * par l'organisation
-* Parler de la problématique du pollueur-payeur (rarement maintenu par celui qui a développé). 
+* Parler de la problématique du pollueur-payeur (rarement maintenu par celui qui a développé).
     * Indiquer qu'il est important pour bien développer de maintenir aussi du code.
     * appliquer ces techniques en début de récupération de maintenance est positif (meilleure maintenabilité et montée en connaissance)
     * le karma : il faut bien commencer quelque part dans la situation difficile actuelle
