@@ -94,69 +94,15 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * évoquer le mouvement DevOps, récent mais appelé à un grand avenir
         * profite grandement des préceptes décrits ici : automatisation, indépendance aux environnements
     1. Suivi de la qualité de l'ensemble du patrimoine applicatif
-    * stratégie de mise en place
-        * peut-être lourd à gérer et à maintenir.
-            * Bien savoir ce qu'on en attend et le partager avec la direction.
-            * utile uniquement si c'est vraiment utilisé
-        * sauf si stratégie d'entreprise, mieux vaut y aller graduellement
-        * certaines applications tout compris ou dans le nuage peuvent aider
-            * avantage : moins de maintenance, intégration entre briques plus poussée (et plus facile)
-            * désavantages : utilisation partielle compliquée, interopérabilité souvent plus complexe
-            * quelques exemples d'[usines en ligne](http://deors.wordpress.com/2012/10/03/developer-day/) : github, jira studio, trac
-            * attention à la localisation du code source et à la sécurité
-* RETOUR SUR LE SCENARIO CATASTROPHE
-    * un code plus clair et compréhensible
-    * documentation plus à jour (wiki, tests)
-    * pas de crainte de modifier et outils : pas de code mort
-    * tests unitaires limitent les risques de régression fonctionnelle
-    * n'empêche pas de faire n'importe quoi, mais aide grandement le développeur.
+* RETOUR SUR LE SCENARIO CATASTROPHE.
 * MISE EN PRATIQUE (différentes possibilités)
 * INDICATEURS QUALITE
-    * suivi d'un certain nombre d'indicateurs qualité (capture d'écran sonar)
-        * complexité (cyclomatique?) : utile globalement mais il peut être normal d'avoir du code complexe
-        * taux de couverture des tests
-            * peut-être acceptable de ne pas être à 100% si c'est le code métier important qui est testé
-            * la tendance en ce moment est plutôt de considérer qu'il est intéressant de couvrir le code à 100% (si du code n'a pas besoin d'être testé, pas de valeur ajoutée, peut-être faut-il le supprimer, cf Lombok)
-        * couverture javadoc sur les API publiques (attention, cela ne vérifie pas la pertinence)
-        * ...
-    * pour le développeur, pour l'équipe, pour le management
-    * attention à ne l'utiliser que comme aide à contextualiser. 100% cache un projet extrêmement simple ou alors des mauvais choix
-        * commentaire _ceci est un commentaire_ (cela arrive dans le cadre d'externalisations)
-        * pas d'accesseurs lorsque l'on utilise lombok : normal
-        * lorsque l'on étend des classes de bibliothèques, des erreurs sur les signatures originelles ne peuvent pas être corrigées.
-        * désactiver les règles peut parfois être utiles, mais seulement si jamais nécessaire
-    * un point plus utile que la note instantanée est l'évolution.
-        * Certaines entreprises comme la RATP contractualisent parfois cette évolution pour la maintenance.
-    * dette technique contractualisée (TODO)
-    * expliquer les premières étapes de reprise en maintenance
-        1. lister et récupérer l'ensemble des contenus : code source, documentation, URLs, ...
-        1. lire la documentation de démarrage si elle existe
-        1. lire ou parcourir l'ensemble de la documentation
-        1. installation d'un environnement de dev complet (compiltation, packaging, infrastructure, ne pas oublier les données)
-            * Tout devrait être disponible
-        1. Effectuer toutes les corrections ou oublis nécessaires pour que l'installation soit effectivement possible pour un nouvel arrivant
-        1. Prévoir un plan d'action à plus ou moins long terme pour suivre l'ensemble des bonnes pratiques évoquées
-            * intégration plus ou moins poussée à une usine de développement
-                * penser aux coûts globaux (si l'on veut sonar, il faut probablement utiliser maven par exemple)
-            * rationalisation des environnements
-            * packaging indépendant de l'environnement
-            * mise en place d'un processus d'amélioration continue de la qualité
-        1. Point d'étape avec le management et les utilisateurs
-            * Formalisation orale ou contractuelle du mode de fonctionnement
-        1. Prise en charge du premier ticket
-        * Lors de l'ensemble de ces étapes, il faut noter toutes les questions qui viennent à l'esprit
-            * cette étape est très utile car c'est un tests grandeur nature. Elle doit être répétée à chaque arrivée dans l'équipe
 * CONCLUSION TODO
     * Rappel sur les points les plus importants
         * Less is More : pour cela, comprendre toujours dans le détail le code écrit ou maintenu
             * normalement, devriez avoir peur de la quantité de choses à connaître à fond
             * bien de savoir ce qui est attendu de vous
             * c'est cette diversité qui fait que le boulot reste intéressant après de nombreuses années
-        * Remettre en cause sans craindre mais sans ignorer ou minimiser les impacts.
-            * le code source
-            * l'architecture technique et les choix de bibliothèques
-            * les outils de développement
-        * Ne pas se baser sur les modes mais plutôt sur des besoins précis que l'on peut exprimer
     * Ce qui commencê à être généralisé
         * bonnes pratiques de dev
         * le concept d'usine de développement, outillage qualité
