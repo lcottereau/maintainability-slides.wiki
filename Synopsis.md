@@ -1,14 +1,14 @@
 Voir [les proposition d'exercices](Exercices) avec les élèves.
 
-# PRÉSENTATION
-# INTRODUCTION A LA MAINTENABILITE
-# 5 BONNES PRATIQUES
-## #WTF (incompréhension)
-## Less is More
-## Your code is your documentation)
-## Remaniement et nettoyage permanent
-## Utiliser toutes les informations disponibles
-* [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/)
+1. PRÉSENTATION
+1. INTRODUCTION A LA MAINTENABILITE
+1. 5 BONNES PRATIQUES
+    1. #WTF (incompréhension)
+    1. Less is More
+    1. Your code is your documentation)
+    1. Remaniement et nettoyage permanent
+    1. Utiliser toutes les informations disponibles
+1. [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/)
     1. Suivi des tickets
         * à la fois pour les bugs et les évolutions
         * pas de documentation énorme donc nécessité de tout suivre, même petits bugs rapides à corriger
