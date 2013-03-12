@@ -146,18 +146,6 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         1. Prise en charge du premier ticket
         * Lors de l'ensemble de ces étapes, il faut noter toutes les questions qui viennent à l'esprit
             * cette étape est très utile car c'est un tests grandeur nature. Elle doit être répétée à chaque arrivée dans l'équipe
-    * faire utiliser Sonar aux élèves sur une plateforme en ligne sur un projet précedent.
-        * le livrable est le code mis à jour avec l'explication des choix des points améliorés ou non
-        * cinq point sonar doivent être améliorés
-        * la note tiendra compte de la criticité de la correction, du coût de la correction : une meilleure note pour les corrections utiles et pas chères
-    * récupération d'un projet précédent (plutôt en groupe)
-        * je le passe dans Sonar
-        * je fais un compte-rendu du résultat
-        * je propose des améliorations et expliquant comment choisir les plus efficaces et les moins chères
-    * Il faut trouver sur quoi les faire bosser côté pratique (sur le code du projet qui est repris)
-        * leur faire proposer des améliorations sur un bout de code donné avec analyse sonar. Comparer les différentes solutions (leur montrer qu'il n'y a pas UNE solution)
-        * leur faire coder un test unitaire
-        * TODO
 * CONCLUSION TODO
     * Rappel sur les points les plus importants
         * Less is More : pour cela, comprendre toujours dans le détail le code écrit ou maintenu
