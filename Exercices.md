@@ -1,3 +1,5 @@
+# Les exercices de participation
+
 1. PRÉSENTATION
     1. Questions préliminaires
     1. Définitions de maintenabilité
@@ -6,7 +8,9 @@
 1. 5 BONNES PRATIQUES
     1. Exemple de compréhension des sessions web
     1. Différence entre framework et bibliothèques
-    1. après Lombok : chacun prend une classe du modèle et la refond (Ils commiteront une fois chez eux ?)
+    1. après Lombok : chacun prend une classe du modèle et la refond. Utiliser toutes les remarques que j'ai fait dans Less Is More.
+    1. après documenation : groupes projets font le squelette de la documentation. Ils argumentent ce qu'ils on mis ou pas.
+    1. après les tests unitaires : ils sélectionnent les parties qu'il leur semble important à tester. Ils créent les tests (leur rappeler le erreur avant).
 1. USINE DE DEV
     1. Travail avec sonar
         1. Donner l'URL de Sonar (IP?) en présentant quelques grandes parties
@@ -16,12 +20,7 @@
     1. Indiquer qu'ils ont tous modifié du code et qu'il faut le commiter et que ça marche encore à la fin. Propositions de stratégie ?
 
 # D'autres idées
-* après Less is More : sélectionner quelques classes du projet commun et demander aux élèves ce qu'ils pensent qui pourrait être supprimé.
-* sur les tests unitaires : leur demander de sélectionner ce qui est le plus important à tester et essayer quelques tests
-* quelque chose sur la documentation : on propose tous ensemble une stratégie ? Creuser aussi sur les trucs automatisés ?
-* réfléchir ensemble à comment commiter tout ça
 * travail à long terme : faire utiliser Sonar aux élèves sur une plateforme en ligne sur un projet précedent.
     * le livrable est le code mis à jour avec l'explication des choix des points améliorés ou non
     * cinq point sonar doivent être améliorés
     * la note tiendra compte de la criticité de la correction, du coût de la correction : une meilleure note pour les corrections utiles et pas chères
-* coder un test unitaire ?
