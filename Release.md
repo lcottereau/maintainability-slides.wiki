@@ -11,3 +11,4 @@ Les étapes à suivre pour mettre en *production* la présentation
 1. Merge du `master`: `git merge master`
 1. *(facultatif)* : passer tous les textes en chemin sur svg/usine-dev.svg
 1. Création d'un tag : `git tag -a <date_presentation>`
+1. Pousser tout sur le dépôt github : `git push origin gh-pages`
