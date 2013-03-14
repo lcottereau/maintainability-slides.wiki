@@ -10,9 +10,9 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     1. Utiliser toutes les informations disponibles
 1. [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/)
     1. Suivi des tickets
-        * à la fois pour les bugs et les évolutions
-        * pas de documentation énorme donc nécessité de tout suivre, même petits bugs rapides à corriger
-        * réfléchir à qui saisit, administre et voit les tickets (problèmatiques d'efficacité, de conservation de l'historique, de compréhension _téléphone arabe_)
+        * à ajuster mais a priori tout car pas de doc énorme
+        * workflow : qui saisit, administre, voit les tickets
+        * problèmatiques d'efficacité, de conservation de l'historique, de compréhension _téléphone arabe_
         * en agile, la saisie est un peu différente (user stories)
         * suggestions
             * bugzilla (compliqué mais complet et pérenne)
@@ -20,107 +20,60 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
             * suivi des tickets intégrés (en général très simples) : github, gitlab, trac, jira
     1. Poste utilisateur
         1. Editeur de code source
-            * ce que vous pouvez rechercher
-                * compilation automatique
-                * des tests et vérifications intégrées et lancées en tâche de fond
-                * des raccourcis pour le refactoring et les tests unitaires sont utiles
-                * automatisation des règles de codage
             * suggestions :
                 * Eclipse (très lourd mais versatile),
                 * IntelliJ (excellent mais non open source et payant),
                 * NetBeans (moche mais maintenant semble intéressant, pour J2EE en particulier)
                 * mais pourquoi pas vi ou emacs avec les bons plugins
-                * un projet pérenne ne devrait pas être lié à un IDE ou à une version (donc pas commit des fichiers de configuration spécifiques, genre .project)
-            * ne sera jamais plus utile que la maîtrise que le développeur en a. il est nécessaire d'apprendre à bien s'en servir
-                * capacités
-                * raccourcis clavier
+                * un projet pérenne ne devrait pas être lié à un IDE ou à une version : pas commit des fichiers de configuration spécifiques (genre .project)
         1. [Maven](https://maven.apache.org/guides/getting-started/index.html) : bonnes pratiques de gestion de projet
-            * gestionnaire de dépendances
-            * ensemble de bonnes pratiques _gratuites_ : convention over configuration
-                * organisation des répertoires
-                * TODO
-            * gestionnaire de construction
-                * prépackagé pour jar et war et extensible
-                * différenciation entre les version SNAPSHOT et finales
-            * nombreux plugins
-    1. Site web du code source
-        * Echange avec les autres développeurs ou membres projet
-        * pas d'authentification ou alors facile pour tous (SSO d'entreprise par exemple)
-        * suggestions : webgit inclus avec git
+            * incontournable aujourd'hui : à la fois très pratique et tous les plugins sont développés pour.
+    1. Site web du code source : échange avec les autres développeurs ou membres projet
     1. Gestion des sources
         * sauvegarde, historique, partage
-        * TODO parler des branches et des tags
-        * TODO parler des hookups git
+        * TODO décrire git-flow avec une capture d'écran : utiliser branches et tags participe à la documentation
         * suggestions
-            * ce qui est en place par défaut (pas le premier truc à faire évoluer)
-            * CVS était chouette mais maintenant complètement dépassé
-            * Subversion mieux que CVS (support, changements atomiques) mais pas terrible
-            * Les gestionnaires distribués sont à privilégier, git en particulier (svn est sur github !)
-            * histoire rapide de git : pas mal de support aujourd'hui, github, pérennité
+            * a priori, garder ce qui est en place (pas le premier truc à faire évoluer)
+            * CVS est dépassé
+            * Subversion mieux que CVS (support, changements atomiques) mais pas distribué
+            * Les gestionnaires distribués sont à privilégier
+            * histoire rapide de git : pas mal de support aujourd'hui, github (svn est dessus TODO), pérennité
+        * TODO parler des hookups git (sur la slide générale)
     1. Revue de code
-        * parfois a priori (par exemple Google, avec un nombre de validations dépendant de la criticité du projet)
-        * parfois a posteriori (suivi d'un développeur junior ou d'un stagiaire par un senior à moindre coût)
-        * objectifs assez similaire au pair programming mais plus facile à mettre en place et différemment efficace
-            * moins de communication et de partage
-            * meilleure validation effective de la maintenabilité long terme
+        * a priori par ex à Google, avec un nombre de validations dépendant de la criticité du projet
+        * a posteriori par ex suivi à moindre coût d'un développeur junior ou d'un stagiaire par un senior
+        * objectifs assez similaire au pair programming mais plus facile à mettre en place avec moins de communication et de partage
     1. Documentation
-        * Pour documenter ce qui n'est pas documentable dans le code
-        * suggestions :
-            * wiki autonome : le wiki d'entreprise (habitude pour les utilisateurs)
-            * wiki intégré : github, trac, gitlab
-    1. Intégration continue
-        * Vérifier en permanence la compilation et l'ensemble des tests
-        * différentes stratégies de lancement (au commit, régulier)
-            * en fonction du besoin de réactivité, du nombre de commits, des durées de compilation et de tests
-            * stratégies mixtes possibles si build trop long
-                * tests de montée en charge une fois par semaine
-                * packaging des binaires que sur les versions non SNAPSHOT
-        * penser à exécuter le maximum de tests en local (unitaires au minimum)
-        * suggestions
+        * Sonar fournit facilement javadoc et TODO via doxygen
+    1. Intégration continue : vérifier et réaliser en permanence et automatiquement
+    1. Suivi de la qualité de l'ensemble du patrimoine applicatif
+        * différentes stratégies de lancement (par le push, scruter régulièrement, systématique cron)
+        * maximum de tests en local : "casser le build" doit être une exception (TODO lien vers plugin jenkins de gamification)
+        * suggestions TODO
             * hudson/jenkins : opensource, largement utilisé, nombreux plugins et langages mais pas très user-friendly
             * cruise control
             * closed source : atlassian bamboo, jetbrains teamcity, microsoft Team Foundation Servre
     1. Dépôt de binaires
-        * pour rendre disponible des packages binaires projet à tous
-            * pas besoin d'avoir les sources pour installer en production
-            * partage des bibliothèques utilitaires développées de manière centralisée
         * mirroir pour économiser la bande passante externe
-        * pour les dépendances qui ne sont pas disponibles publiquement (Drivers Oracle par exemple)
+        * mise à disposition des drivers oracle par exemple
+        * pas besoin d'avoir les sources pour installer sur les environnements
         * suggestions
-            * apache nexus : open source, grosse communauté, simple
+            * TODO apache nexus : open source, grosse communauté, simple
             * un autre TODO ?
     1. Tests d'intégration et mise en production
         * intégration/[déploiement](http://blog.octo.com/continuous-deployment/)/... continu : TODO
-        * évoquer le mouvement DevOps, récent mais appelé à un grand avenir
-        * profite grandement des préceptes décrits ici : automatisation, indépendance aux environnements
-    1. Suivi de la qualité de l'ensemble du patrimoine applicatif
+        * Après tests qui sont du code, partie système/exploitation suit : DevOps (avec par exemple Chef ou Puppet TODO liens)
+        * Les préceptes décrits ici : automatisation, indépendance aux environnements, ... sont presque un pré-requis
 * RETOUR SUR LE SCENARIO CATASTROPHE.
 * MISE EN PRATIQUE (différentes possibilités)
 * INDICATEURS QUALITE
 * CONCLUSION TODO
-    * Rappel sur les points les plus importants
-        * Less is More : pour cela, comprendre toujours dans le détail le code écrit ou maintenu
-            * normalement, devriez avoir peur de la quantité de choses à connaître à fond
-            * bien de savoir ce qui est attendu de vous
-            * c'est cette diversité qui fait que le boulot reste intéressant après de nombreuses années
-    * Ce qui commencê à être généralisé
-        * bonnes pratiques de dev
-        * le concept d'usine de développement, outillage qualité
-    * Les axes qui doivent encore être améliorés en entreprise
-        * le concept de patrimoine de code
-        * du coup, l'intérêt d'investir sur la qualité du code, que ce soit en investissement ou en exploitation
-        * l'utilisation formelle, voire contractualisée, de la dette techniques
-        * le développement de la culture des [artisans codeur](http://training.xebia.fr/formations-java-jee/formation-tdd-software-craftsmanship.html)
 
 A caser :
 * règles partagées de formattage et imports (peut être automatisé par IDE ou hooks git)
-* l'objectif de la présentation (évoquer sans trop de détails, donner des pistes de réflexion et de travail, ...)
 * la métaphore de l'écologie
-* des petits sondages (qu'est-ce que la maintenabilité, qui a fait de la maintenance en stage/apprentissage, ...) avec idéalement des statistiques réelles pour les résultats
-* [clean code](http://blog.octo.com/les-artisans-codeurs-chez-octo/).
 * où parler de l'intérêt des liens URL entre les différents contenus de l'usine de dev ?
 * mode de fonctionnement flickr avec activation des fonctionnalités ou non
-* penser aux crédits logiciels et photo
 
 Ne sera probablement pas décrit (ou alors si on a du temps en plus):
 * parler de la gestion des postes clients (IE 6 par exemple quand dev sous Linux) : dans la section sur les environnements de dev ?
