@@ -8,7 +8,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     1. Your code is your documentation)
     1. Remaniement et nettoyage permanent
     1. Utiliser toutes les informations disponibles
-1. [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/)
+1. [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/) et DETTE TECHNIQUE
     1. Suivi des tickets
         * à ajuster mais a priori tout car pas de doc énorme
         * workflow : qui saisit, administre, voit les tickets
@@ -64,10 +64,8 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * intégration/[déploiement](http://blog.octo.com/continuous-deployment/)/... continu : TODO
         * Après tests qui sont du code, partie système/exploitation suit : DevOps (avec par exemple Chef ou Puppet TODO liens)
         * Les préceptes décrits ici : automatisation, indépendance aux environnements, ... sont presque un pré-requis
-* RETOUR SUR LE SCENARIO CATASTROPHE.
-* MISE EN PRATIQUE (différentes possibilités)
-* INDICATEURS QUALITE
-* CONCLUSION TODO
+1. STRATEGIE DE REPRISE
+1. CONCLUSION
 
 A caser :
 * règles partagées de formattage et imports (peut être automatisé par IDE ou hooks git)
