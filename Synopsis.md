@@ -69,11 +69,10 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
 
 A caser :
 * règles partagées de formattage et imports (peut être automatisé par IDE ou hooks git)
-* la métaphore de l'écologie
-* où parler de l'intérêt des liens URL entre les différents contenus de l'usine de dev ?
-* mode de fonctionnement flickr avec activation des fonctionnalités ou non
+* la métaphore de l'écologie ?
 
 Ne sera probablement pas décrit (ou alors si on a du temps en plus):
+* mode de fonctionnement flickr avec activation des fonctionnalités ou non
 * parler de la gestion des postes clients (IE 6 par exemple quand dev sous Linux) : dans la section sur les environnements de dev ?
 * note sur les choix de carrière, exigez un ordinateur puissant, cela coûte beaucoup moins cher que votre temps perdu. Faut-il forcément travailler à un endroit où une usine de développement est en place ?
 * les différences entre outils par projet et outils centralisés pour l'usine de développement
