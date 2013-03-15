@@ -6,7 +6,7 @@ Les étapes à suivre pour mettre en *production* la présentation
 1. Supprimer le répertoire reveal : `rm -rf reveal`
 1. Passer sur la branche gh-pages : `git checkout gh-pages`
 1. Supprimer le contenu du répertoire reveal : `rm -rf reveal/*`
-1. Le remplacer par la [distribution mise à jour](https://github.com/hakimel/reveal.js/archive/master.zip
+1. Le remplacer par la [distribution mise à jour](https://github.com/hakimel/reveal.js/archive/master.zip)
 1. Commiter la mise à jour de reveal : `git add --all; git commit -m "mise à jour de reveal pour gh-pages"`
 1. Merge du `master`: `git merge master`
 1. *(facultatif)* : passer tous les textes en chemin sur svg/usine-dev.svg
