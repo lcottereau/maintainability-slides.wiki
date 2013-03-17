@@ -31,28 +31,27 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     1. Site web du code source : échange avec les autres développeurs ou membres projet
     1. Gestion des sources
         * sauvegarde, historique, partage
-        * TODO décrire git-flow avec une capture d'écran : utiliser branches et tags participe à la documentation
-        * suggestions
+        * suggestions TODO ordre
             * a priori, garder ce qui est en place (pas le premier truc à faire évoluer)
             * CVS est dépassé
             * Subversion mieux que CVS (support, changements atomiques) mais pas distribué
             * Les gestionnaires distribués sont à privilégier
             * histoire rapide de git : pas mal de support aujourd'hui, github (svn est dessus TODO), pérennité
+        * TODO décrire git-flow avec une capture d'écran : utiliser branches et tags participe à la documentation
         * TODO parler des hookups git (sur la slide générale)
     1. Revue de code
         * a priori par ex à Google, avec un nombre de validations dépendant de la criticité du projet
         * a posteriori par ex suivi à moindre coût d'un développeur junior ou d'un stagiaire par un senior
         * objectifs assez similaire au pair programming mais plus facile à mettre en place avec moins de communication et de partage
-    1. Documentation
-        * Sonar fournit facilement javadoc et TODO via doxygen
     1. Intégration continue : vérifier et réaliser en permanence et automatiquement
-    1. Suivi de la qualité de l'ensemble du patrimoine applicatif
-        * différentes stratégies de lancement (par le push, scruter régulièrement, systématique cron)
         * maximum de tests en local : "casser le build" doit être une exception (TODO lien vers plugin jenkins de gamification)
         * suggestions TODO
             * hudson/jenkins : opensource, largement utilisé, nombreux plugins et langages mais pas très user-friendly
             * cruise control
             * closed source : atlassian bamboo, jetbrains teamcity, microsoft Team Foundation Servre
+    1. Documentation : wiki et Sonar (javadoc et TODO via doxygen)
+        * pour wiki, le point d'attention est la syntaxe
+    1. Suivi de la qualité de l'ensemble du patrimoine applicatif
     1. Dépôt de binaires
         * mirroir pour économiser la bande passante externe
         * mise à disposition des drivers oracle par exemple
@@ -63,7 +62,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     1. Tests d'intégration et mise en production
         * intégration/[déploiement](http://blog.octo.com/continuous-deployment/)/... continu : TODO
         * Après tests qui sont du code, partie système/exploitation suit : DevOps (avec par exemple Chef ou Puppet TODO liens)
-        * Les préceptes décrits ici : automatisation, indépendance aux environnements, ... sont presque un pré-requis
+    * Les préceptes décrits ici : automatisation, indépendance aux environnements, ... sont presque un pré-requis
 1. STRATEGIE DE REPRISE
 1. CONCLUSION
 
