@@ -41,12 +41,12 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * a priori par ex à Google, avec un nombre de validations dépendant de la criticité du projet
         * a posteriori par ex suivi à moindre coût d'un développeur junior ou d'un stagiaire par un senior
         * objectifs assez similaire au pair programming mais plus facile à mettre en place avec moins de communication et de partage
-    1. Intégration continue : vérifier et réaliser en permanence et automatiquement
-        * maximum de tests en local : "casser le build" doit être une exception (TODO lien vers plugin jenkins de gamification)
-        * suggestions TODO
+    1. Intégration continue : être feinéant mais plus efficace (Automatisation de tâches / Plateforme proche de la production / Repérer les problèmes au plus tôt)
+        * maximum de tests en local : "casser le build" doit être une exception et [peut être suivi](https://wiki.jenkins-ci.org/display/JENKINS/The+Continuous+Integration+Game+plugin)
+        * suggestions
             * hudson/jenkins : opensource, largement utilisé, nombreux plugins et langages mais pas très user-friendly
             * cruise control
-            * closed source : atlassian bamboo, jetbrains teamcity, microsoft Team Foundation Servre
+            * closed source : atlassian bamboo, jetbrains teamcity, microsoft Team Foundation Server
     1. Documentation : wiki et Sonar (javadoc et TODO via doxygen)
         * pour wiki, le point d'attention est la syntaxe
     1. Suivi de la qualité de l'ensemble du patrimoine applicatif
