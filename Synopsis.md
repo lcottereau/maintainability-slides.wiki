@@ -31,14 +31,12 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     1. Site web du code source : échange avec les autres développeurs ou membres projet
     1. Gestion des sources
         * sauvegarde, historique, partage
-        * suggestions TODO ordre
+        * suggestions :
             * a priori, garder ce qui est en place (pas le premier truc à faire évoluer)
             * CVS est dépassé
-            * Subversion mieux que CVS (support, changements atomiques) mais pas distribué
-            * Les gestionnaires distribués sont à privilégier
-            * histoire rapide de git : pas mal de support aujourd'hui, github (svn est dessus TODO), pérennité
-        * TODO décrire git-flow avec une capture d'écran : utiliser branches et tags participe à la documentation
-        * TODO parler des hookups git (sur la slide générale)
+            * Subversion mieux que CVS (support, communauté, suivi mouvements, changements atomiques)
+            * Les gestionnaires distribués sont à privilégier (historiques fins, gestion du partage)
+            * histoire rapide de git : le plus répandu aujourd'hui (pérennité), github
     1. Revue de code
         * a priori par ex à Google, avec un nombre de validations dépendant de la criticité du projet
         * a posteriori par ex suivi à moindre coût d'un développeur junior ou d'un stagiaire par un senior
