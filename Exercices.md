@@ -22,6 +22,7 @@
 # D'autres idées
 * après état des lieux de la stratégie de reprise
     * chaque groupe essaie d'installer le projet sur lequel il n'a pas travaillé et établit une stratégie. 30 minutes pour les premiers pas.
+* après environnements : identifier ce qui nécessiterait d'être externalisé
 * travail à long terme : faire utiliser Sonar aux élèves sur une plateforme en ligne sur un projet précedent.
     * le livrable est le code mis à jour avec l'explication des choix des points améliorés ou non
     * cinq point sonar doivent être améliorés
