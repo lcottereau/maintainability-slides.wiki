@@ -54,9 +54,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * mirroir pour économiser la bande passante externe
         * mise à disposition des drivers oracle par exemple
         * pas besoin d'avoir les sources pour installer sur les environnements
-        * suggestions
-            * TODO apache nexus : open source, grosse communauté, simple
-            * un autre TODO ?
+        * suggestions : nexus (par la société à l'origine de maven) est majoritaire
     1. Tests d'intégration et mise en production
         * intégration/[déploiement](http://blog.octo.com/continuous-deployment/)/... continu : TODO
         * Après tests qui sont du code, partie système/exploitation suit : DevOps (avec par exemple Chef ou Puppet TODO liens)
