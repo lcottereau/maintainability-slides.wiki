@@ -28,6 +28,8 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
                 * un projet pérenne ne devrait pas être lié à un IDE ou à une version : pas commit des fichiers de configuration spécifiques (genre .project)
         1. [Maven](https://maven.apache.org/guides/getting-started/index.html) : bonnes pratiques de gestion de projet
             * incontournable aujourd'hui : à la fois très pratique et tous les plugins sont développés pour.
+            * du coup améliore aussi l'intégration des nouveaux
+            * [SBT](http://www.scala-sbt.org/) fait un peu les mêmes choses avec Play (moins versatile)
     1. Site web du code source : échange avec les autres développeurs ou membres projet
     1. Gestion des sources
         * sauvegarde, historique, partage
