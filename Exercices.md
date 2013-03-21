@@ -14,12 +14,11 @@
 1. ENVIRONNEMENTS
     1. Identifier ce qui nécessiterait d'être externalisé sur chacun des 2 projets pendant 10 minutes. Puis à nouveau tour de table. _20 minutes_
 1. USINE DE DEV
-    1. Travail avec sonar
-        1. Donner l'URL de Sonar (IP?) en leur parlant des "points chauds"
-        1. Chaque binôme a 20 minutes pour décider les 5 trucs à améliorer en priorité (expliciter criticité/coûts, ne pas oublier la documentation, la couverture des tests, ...). Chacun présente (3 minutes max)
-        1. Sur chaque projet, je propose 2-3 classes ou règles sonar que chaque binôme va travailler. _30 minutes_
 1. STRATEGIE DE REPRISE
-    1. chaque groupe essaie d'installer le projet sur lequel il n'a pas travaillé et établit une stratégie. _20 minutes_
+    1. Etat des lieux : chaque groupe essaie d'installer le projet sur lequel il n'a pas travaillé et établit une stratégie. _20 minutes_
+    1. Stratégie : _30 minutes_
+        1. chaque binôme a 20 minutes pour décider les 5 trucs à améliorer en priorité. A nouveau un tour de table.
+        1. Sur chaque projet, je propose des règles (cf plus bas) que chaque binôme va travailler. 
 1. CONCLUSION
     1. Indiquer qu'ils ont tous modifié du code et qu'il faut le commiter et que ça marche encore à la fin. Propositions de stratégie ? Bien penser à git gui.
 
@@ -56,6 +55,10 @@ A discuter
     * `resources/spring/*properties`
     * `log4j.properties` sauf si c'est le log par défaut et qu'il est 
     * dans `test/selenium/add-job.html`, URL en dur -> problématique ?
+
+### Améliorations
+* ANAF : visibility, names, duplication, portabilité
+* AA : commented-out code, visibility, unused imports, local before return, TU</li>
 
 # D'autres idées
 * travail Sonar à long terme : même travail que celui sur Sonar mais avec plus de points. Le livrable est le code mis à jour avec l'explication de la démarche et des choix
