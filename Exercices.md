@@ -9,10 +9,10 @@
     1. Exemple de compréhension des sessions web. _3 minutes_
     1. Différence entre framework et bibliothèques. _3 minutes_
     1. après Lombok : chacun prend une classe du modèle et la refond. Utiliser toutes les remarques de l'exemple. _20-30 minutes_
-    1. A la fin de Less Is More : chacun propose un truc à nettoyer sur son projet. 10 minutes de réflexion puis chacun propose un truc nouveau à son tour. La dernière équipe à proposer un truc gagne.
+    1. A la fin de Less Is More : chacun propose un truc à nettoyer sur son projet. 10 minutes de réflexion puis chacun propose un truc nouveau à son tour. La dernière équipe à proposer un truc gagne. _20 minutes_
     1. après les tests unitaires : choix en groupe projet de la méthode à tester (idéalement une nouvelle fonctionnalité). Ils créent les tests (leur rappeler le "erreur avant"). _20 minutes_
 1. ENVIRONNEMENTS
-    1. Identifier ce qui nécessiterait d'être externalisé sur chacun des 2 projets. _20 minutes_
+    1. Identifier ce qui nécessiterait d'être externalisé sur chacun des 2 projets pendant 10 minutes. Puis à nouveau tour de table. _20 minutes_
 1. USINE DE DEV
     1. Travail avec sonar
         1. Donner l'URL de Sonar (IP?) en leur parlant des "points chauds"
