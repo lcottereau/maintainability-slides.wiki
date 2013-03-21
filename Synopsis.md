@@ -58,14 +58,13 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * pas besoin d'avoir les sources pour installer sur les environnements
         * suggestions : nexus (par la société à l'origine de maven) est majoritaire
     1. Tests de qualification et mise en production
-        * Evoquer après l'intégration continue, la [livraison et le déploiement continus](http://blog.octo.com/continuous-deployment/)
+        * Evoquer après l'intégration continue, la [livraison et le déploiement continus](http://blog.octo.com/continuous-deployment/). Cela fonctionne chez Facebook (2 d/j), Flickr (feature flipping, 10 d/j), Etsy (25 d/j)
         * Après tests qui sont du code, partie système/exploitation suit : DevOps (avec par exemple [Puppet](https://puppetlabs.com/) ou [Chef](http://www.opscode.com/chef/))
     * Les préceptes décrits ici : automatisation, indépendance aux environnements, ... sont presque un pré-requis
 1. STRATEGIE DE REPRISE
 1. CONCLUSION
 
 Ne sera probablement pas décrit (ou alors si on a du temps en plus):
-* mode de fonctionnement flickr avec activation des fonctionnalités ou non
 * parler de la gestion des postes clients (IE 6 par exemple quand dev sous Linux) : dans la section sur les environnements de dev ?
 * note sur les choix de carrière, exigez un ordinateur puissant, cela coûte beaucoup moins cher que votre temps perdu. Faut-il forcément travailler à un endroit où une usine de développement est en place ?
 * les différences entre outils par projet et outils centralisés pour l'usine de développement
