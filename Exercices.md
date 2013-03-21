@@ -27,15 +27,17 @@
 
 ### Nettoyages
 * Lombok (déjà vu)
-* nettoyage des fichiers IDE ou locaux (ANAF/anaf.iml, AA/hsqldb.log)
-* nettoyage des fichiers vides/inutiles (AA/test/import.sql)
-* commentaires inutiles ou code commenté
+* nettoyage des fichiers IDE ou locaux (ANAF/anaf.iml, AA/hsqldb.log, AA/*.launch)
+* nettoyage des fichiers vides/inutiles (AA/test/import.sql, AA/test/data.yml, AA/Readme.md)
+* commentaires inutiles ou code commenté (par exemple conf spring)
 * imports inutiles
 * utilisation de Joda Time (AA/seleniumITCase)
 * homogénéiser les formats des tests selenium
 * duplication de code : (AA/LoginManager/getLogin, Entreprise et CFA)
 * meilleur HTML (ANAF) et utilisation CSS
 * factorisation (pages d'erreurs ANAF)
+* répertoires liés à subversion à la racine
+* fichiers de configuration spring de test avec mêmes noms que main pour éviter reconfiguration
 
 A discuter
 * Trop de plomberie ? AA/SeleniumTestHelper
@@ -46,10 +48,14 @@ A discuter
 * fichier test ? ANAF/app/views/listeApprentis.html
 
 ### Environnements
-#### ANAF
-* tout ce qui contient `amine`
-#### Annuraire des Anciens
-
+* ANAF
+    * tout ce qui contient `amine` : `grep -R "amine" *`
+    * dans `application.conf` : le type d'environnement, secret.key (github public!).
+* Annuraire des Anciens
+    * `applicationContext-security.xml` avec des hash de mots de passe
+    * `resources/spring/*properties`
+    * `log4j.properties` sauf si c'est le log par défaut et qu'il est 
+    * dans `test/selenium/add-job.html`, URL en dur -> problématique ?
 
 # D'autres idées
 * travail Sonar à long terme : même travail que celui sur Sonar mais avec plus de points. Le livrable est le code mis à jour avec l'explication de la démarche et des choix
