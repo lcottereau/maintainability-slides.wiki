@@ -20,7 +20,7 @@
         1. chaque binôme a 20 minutes pour décider les 5 trucs à améliorer en priorité. A nouveau un tour de table.
         1. Sur chaque projet, je propose des règles (cf plus bas) que chaque binôme va travailler. 
 1. CONCLUSION
-    1. Indiquer qu'ils ont tous modifié du code et qu'il faut le commiter et que ça marche encore à la fin. Propositions de stratégie ? Bien penser à git gui.
+    1. Trouver une stratégie pour regrouper toutes les modifications de code. Responsables de merge ?
 
 ## Suggestions de corrections
 
