@@ -23,7 +23,7 @@
 1. CONCLUSION
     1. Indiquer qu'ils ont tous modifié du code et qu'il faut le commiter et que ça marche encore à la fin. Propositions de stratégie ? Bien penser à git gui.
 
-## Corrections
+## Suggestions de corrections
 
 ### Nettoyages
 * Lombok (déjà vu)
