@@ -57,7 +57,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
         * mise à disposition des drivers oracle par exemple
         * pas besoin d'avoir les sources pour installer sur les environnements
         * suggestions : nexus (par la société à l'origine de maven) est majoritaire
-    1. Tests d'intégration et mise en production
+    1. Tests de qualification et mise en production
         * intégration/[déploiement](http://blog.octo.com/continuous-deployment/)/... continu : TODO
         * Après tests qui sont du code, partie système/exploitation suit : DevOps (avec par exemple Chef ou Puppet TODO liens)
     * Les préceptes décrits ici : automatisation, indépendance aux environnements, ... sont presque un pré-requis
