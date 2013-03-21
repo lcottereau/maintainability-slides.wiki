@@ -8,6 +8,7 @@ Voir [les proposition d'exercices](Exercices) avec les élèves.
     1. Your code is your documentation)
     1. Remaniement et nettoyage permanent
     1. Utiliser toutes les informations disponibles
+1. ENVIRONNEMENTS
 1. [USINE LOGICIELLE](http://blog.octo.com/vers-une-usine-de-developpement-2-0/) et DETTE TECHNIQUE
     1. Suivi des tickets
         * à ajuster mais a priori tout car pas de doc énorme
