@@ -1,6 +1,6 @@
-# Release
+# Release Process
 
-Les étapes à suivre pour mettre en *production* la présentation
+Les étapes à suivre pourprésenter via `gh-pages` la présentation en cours (branche `master`)
 
 1. S'assurer qu'il n'y a rien en cours : `git status`
 1. Supprimer le répertoire reveal : `rm -rf reveal`
