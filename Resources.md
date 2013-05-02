@@ -20,6 +20,7 @@ Ce qu'on n'utilisera pas :
 * Ateliers orateurs [2011](http://www.paris-web.fr/actualites/2011/05/compte-rendu-atelier-orateurs.php) et [2012](http://www.paris-web.fr/actualites/2012/05/compte-rendu-de-latelier-orateurs-2012.php)
 * [3 tricks to better public speaking](http://neiljoglekar.com/what-i-learned-from-our-guest-lecture-at-cmu)
 * [The Art of Public Speaking](http://fr.feedbooks.com/book/3695/the-art-of-public-speaking), Dale Breckenridge Carnegie
+* [Stage fright and the science of public speaking](http://blog.bufferapp.com/what-happens-to-our-brains-when-we-have-stage-fright-the-science-of-public-speaking)
 
 ## Citations
 
