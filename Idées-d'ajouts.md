@@ -1,0 +1,1 @@
+* [pas besoin de sur-optimiser son code](http://blog.xebia.fr/2013/05/27/comprendre-le-fonctionnement-de-la-jvm-article-1/)
