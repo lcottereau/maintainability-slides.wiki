@@ -1,4 +1,4 @@
 * [pas besoin de sur-optimiser son code](http://blog.xebia.fr/2013/05/27/comprendre-le-fonctionnement-de-la-jvm-article-1/)
 * [rasoir d'Ockham](https://fr.wikipedia.org/wiki/Rasoir_d%27Ockham) (vu dans _Le Successeur de Pierre_)
 * préciser les principes de base de numérotation de version
-*[Zero Downtime Deployment](http://blog.octo.com/zero-downtime-deployment/)
+* [Zero Downtime Deployment](http://blog.octo.com/zero-downtime-deployment/)
