@@ -4,3 +4,4 @@
 * [Zero Downtime Deployment](http://blog.octo.com/zero-downtime-deployment/)
 * [Evoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
 * Ajouter le versionning de base de données avec [Liquibase, Flyway ou autre](http://flywaydb.org/#features)
+* La configuration par variable d'environnement est intéressant parce que valable pour tous systèmes : ajouter un lien vers [12 Factor App](http://12factor.net/)
