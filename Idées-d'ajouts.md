@@ -5,3 +5,4 @@
 * [Evoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
 * Ajouter le versionning de base de données avec [Liquibase, Flyway ou autre](http://flywaydb.org/#features)
 * La configuration par variable d'environnement est intéressant parce que valable pour tous systèmes : ajouter un lien vers [12 Factor App](http://12factor.net/)
+* Pour la partie sur le design simple de unix : voir la[ conférence sur les best practices du cloud](http://www.parleys.com/play/519bdedfe4b0549489a4a43b/chapter63/about) : "la carrière d'adam sandler" (30:59) et "les outils unix" (31:33)
