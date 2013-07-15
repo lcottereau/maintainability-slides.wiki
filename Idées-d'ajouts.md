@@ -3,3 +3,4 @@
 * préciser les principes de base de numérotation de version
 * [Zero Downtime Deployment](http://blog.octo.com/zero-downtime-deployment/)
 * [Evoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
+* Ajouter le versionning de base de données avec Liquibase, Flyway (ou autre ?)
