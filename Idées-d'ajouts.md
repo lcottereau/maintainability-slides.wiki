@@ -8,3 +8,4 @@
 * Pour la partie sur le design simple de unix : voir la[ conférence sur les best practices du cloud](http://www.parleys.com/play/519bdedfe4b0549489a4a43b/chapter63/about) : "la carrière d'adam sandler" (30:59) et "les outils unix" (31:33)
 * On lit du code 9 fois plus souvent que l'on n'en écrit
 * Insister sur le terme de code fluide (fluent) dans le #WTF et parler du Builder de Lombok.
+* Ajouter un lien vers [Developer Excuses](http://developerexcuses.com/), soit à la conclusion, soit dans la partie sur la vigilance
