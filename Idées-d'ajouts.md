@@ -11,3 +11,4 @@
 * Ajouter un lien vers [Developer Excuses](http://developerexcuses.com/), soit à la conclusion, soit dans la partie sur la vigilance
 * Demander aux élèves s'ils pensent que la changelog devrait être une documentation ou pas : cela dépend du destinataire. Si développeurs, on peut pointer vers un changelog automatique. Sinon, intérêt à réécrire.
 * Remanier _remaniement permanent et vigilance_ en _Prenez vos responsabilité_ (et on pourrait parler du _software crafmanship_ à ce moment-là
+* Evoquer le [Kaizen](https://en.wikipedia.org/wiki/Kaizen) dans le remaniement permanent et/ou la stratégie de reprise
