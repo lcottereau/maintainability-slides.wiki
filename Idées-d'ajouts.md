@@ -13,3 +13,4 @@
 * Remanier _remaniement permanent et vigilance_ en _Prenez vos responsabilité_ (et on pourrait parler du _software crafmanship_ à ce moment-là
 * Evoquer le [Kaizen](https://en.wikipedia.org/wiki/Kaizen) dans le remaniement permanent et/ou la stratégie de reprise
 * [On ne se préoccupe pas de comment coder un truc, mais comment tout fonctionne et s'imbrique](http://christianheilmann.com/2013/09/26/7-things-about-working-in-i-t-you-dont-learn-in-school/)
+* Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_
