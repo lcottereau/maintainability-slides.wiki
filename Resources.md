@@ -22,6 +22,7 @@ Ce qu'on n'utilisera pas :
 * [The Art of Public Speaking](http://fr.feedbooks.com/book/3695/the-art-of-public-speaking), Dale Breckenridge Carnegie
 * [Stage fright and the science of public speaking](http://blog.bufferapp.com/what-happens-to-our-brains-when-we-have-stage-fright-the-science-of-public-speaking)
 * [No Bullet Points](http://christianheilmann.com/2013/09/18/presentation-creation-tip-unpacking-bullets/)
+* [On Speaking](http://bradfrostweb.com/blog/post/on-speaking/)
 
 ## Citations
 
