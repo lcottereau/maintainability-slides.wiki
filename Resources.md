@@ -6,6 +6,9 @@
 * [Diagram.ly](http://www.diagram.ly/), [Inkscape](http://inkscape.org/?lang=fr) et [Sozi](http://sozi.baierouge.fr/wiki/fr:bienvenue) pour le schéma de l'usine de dev.
 * [Wordle](http://www.wordle.net/) pour le nuage des tags de l'introduction
 
+A essayer ? :
+* [Shower](http://shwr.me/)
+
 Ce qu'on n'utilisera pas :
 * [Power Poligon](https://hacks.mozilla.org/2013/01/power-polygon-html5-slides-with-theming-and-much-more/) est très complet (langues et profils sont intéressants) mais trop moche de base.
 * [fathom.js](http://markdalgleish.com/projects/fathom/)
