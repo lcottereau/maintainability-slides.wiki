@@ -15,3 +15,4 @@
 * [On ne se préoccupe pas de comment coder un truc, mais comment tout fonctionne et s'imbrique](http://christianheilmann.com/2013/09/26/7-things-about-working-in-i-t-you-dont-learn-in-school/)
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_
 * _Any fool can write code that a computer can understand. Good programmers write code that humans can understand._ Martin Fowler
+* Quelques exemples de [choses qui complexifient le code](http://blog.8thlight.com/ryan-verner/2013/10/09/reducing-incidental-complexity-in-our-code-and-in-our-teaching.html) : trop de structures de contrôle, couplage fort, formatage, ...
