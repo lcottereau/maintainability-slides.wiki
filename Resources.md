@@ -27,6 +27,7 @@ Ce qu'on n'utilisera pas :
 * [No Bullet Points](http://christianheilmann.com/2013/09/18/presentation-creation-tip-unpacking-bullets/)
 * [On Speaking](http://bradfrostweb.com/blog/post/on-speaking/)
 * [Presentation skills considered harmful](http://seriouspony.com/blog/2013/10/4/presentation-skills-considered-harmful)
+* [4 easy steps to creating the ultimate presentation deck](http://blog.linkedin.com/2013/10/10/four-easy-steps-to-creating-the-ultimate-presentation-deck/)
 
 ## Citations
 
