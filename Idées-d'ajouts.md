@@ -17,3 +17,4 @@
 * _Any fool can write code that a computer can understand. Good programmers write code that humans can understand._ Martin Fowler
 * Quelques exemples de [choses qui complexifient le code](http://blog.8thlight.com/ryan-verner/2013/10/09/reducing-incidental-complexity-in-our-code-and-in-our-teaching.html) : trop de structures de contrôle, couplage fort, formatage, ...
 * [Étapes de résolution d'un problème](http://blog.8thlight.com/doug-bradbury/2013/10/08/stuck-in-the-muck.html)
+* [Un lien vers _The Way of Testivus_](http://www.artima.com/weblogs/viewpost.jsp?thread=203994)
