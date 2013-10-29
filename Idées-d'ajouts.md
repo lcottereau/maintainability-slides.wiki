@@ -5,8 +5,8 @@
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
 * [Étapes de résolution d'un problème](http://blog.8thlight.com/doug-bradbury/2013/10/08/stuck-in-the-muck.html)
 * On peut vouloir factoriser du code entre plusieurs projets (plusieurs dev). bibliothèque partagée.
-
 * On lit du code 9 fois plus souvent que l'on n'en écrit (source ?)
+* exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 
 ## Pour l'usine de dev (détails)
 
