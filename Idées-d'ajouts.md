@@ -8,6 +8,7 @@
 * On lit du code 9 fois plus souvent que l'on n'en écrit (source ?)
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * [How to be a programmer](http://samizdat.mines.edu/howto/HowToBeAProgrammer.html)
+* Parler de katas (sur comment se tenir à jour ?) avec un lien vers une série
 
 ## Pour l'usine de dev (détails)
 
