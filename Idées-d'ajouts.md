@@ -9,6 +9,7 @@
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * [How to be a programmer](http://samizdat.mines.edu/howto/HowToBeAProgrammer.html)
 * Parler de katas (sur comment se tenir à jour ?) avec un lien vers une série
+* Petite astuce pour [écrire du javadoc](http://www.adam-bien.com/roller/abien/entry/how_to_comment_with_javadoc)
 
 ## Pour l'usine de dev (détails)
 
