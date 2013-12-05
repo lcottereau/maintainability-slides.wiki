@@ -11,3 +11,4 @@
 * mini-retrospective agile à la fin ?
 * Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf journées agiles BDD
 * ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
+* Image sur le product owner tiré de la présentation de Romain Couturier ?
