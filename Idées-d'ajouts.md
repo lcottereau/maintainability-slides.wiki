@@ -1,4 +1,3 @@
-## Pour la maintenabilité
 
 * Parler du _software crafmanship_ dans la partie sur la responsabilité ?
 * Evoquer le [Kaizen](https://en.wikipedia.org/wiki/Kaizen) dans le remaniement permanent et/ou la stratégie de reprise
@@ -10,10 +9,3 @@
 * [How to be a programmer](http://samizdat.mines.edu/howto/HowToBeAProgrammer.html)
 * Parler de katas (sur comment se tenir à jour ?) avec un lien vers une série
 * Petite astuce pour [écrire du javadoc](http://www.adam-bien.com/roller/abien/entry/how_to_comment_with_javadoc)
-
-## Pour l'usine de dev (détails)
-
-* préciser les principes de base de numérotation de version
-* [Zero Downtime Deployment](http://blog.octo.com/zero-downtime-deployment/)
-* [Evoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
-* Ajouter le versionning de base de données avec [Liquibase, Flyway ou autre](http://flywaydb.org/#features)
