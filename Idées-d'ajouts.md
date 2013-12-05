@@ -6,6 +6,6 @@
 * On lit du code 9 fois plus souvent que l'on n'en écrit (source ?)
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * [How to be a programmer](http://samizdat.mines.edu/howto/HowToBeAProgrammer.html)
-* Parler de katas (sur comment se tenir à jour ?) avec un lien vers une série
+* Parler de [katas](http://cyber-dojo.com/) (sur comment s'améliorer). On peut en utiliser un si pas possible d'inclure le projet
 * Petite astuce pour [écrire du javadoc](http://www.adam-bien.com/roller/abien/entry/how_to_comment_with_javadoc)
 * mini-retrospective agile à la fin ?
