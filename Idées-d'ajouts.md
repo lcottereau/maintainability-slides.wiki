@@ -10,3 +10,4 @@
 * Petite astuce pour [écrire du javadoc](http://www.adam-bien.com/roller/abien/entry/how_to_comment_with_javadoc)
 * mini-retrospective agile à la fin ?
 * Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf journées agiles BDD
+* ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
