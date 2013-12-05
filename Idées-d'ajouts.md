@@ -9,3 +9,4 @@
 * Parler de [katas](http://cyber-dojo.com/) (sur comment s'améliorer). On peut en utiliser un si pas possible d'inclure le projet
 * Petite astuce pour [écrire du javadoc](http://www.adam-bien.com/roller/abien/entry/how_to_comment_with_javadoc)
 * mini-retrospective agile à la fin ?
+* Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf journées agiles BDD
