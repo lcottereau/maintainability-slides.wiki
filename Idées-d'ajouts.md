@@ -12,3 +12,4 @@
 * Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf journées agiles BDD
 * ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
 * Image sur le product owner tiré de la présentation de Romain Couturier ?
+* Parler de la [Upstream University](http://upstream-university.org/) ?
