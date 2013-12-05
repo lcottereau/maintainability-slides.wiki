@@ -1,4 +1,3 @@
-
 * Parler du _software crafmanship_ dans la partie sur la responsabilité ?
 * Evoquer le [Kaizen](https://en.wikipedia.org/wiki/Kaizen) dans le remaniement permanent et/ou la stratégie de reprise
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
@@ -9,3 +8,4 @@
 * [How to be a programmer](http://samizdat.mines.edu/howto/HowToBeAProgrammer.html)
 * Parler de katas (sur comment se tenir à jour ?) avec un lien vers une série
 * Petite astuce pour [écrire du javadoc](http://www.adam-bien.com/roller/abien/entry/how_to_comment_with_javadoc)
+* mini-retrospective agile à la fin ?
