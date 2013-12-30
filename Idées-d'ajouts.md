@@ -15,3 +15,4 @@
 * Parler de la [Upstream University](http://upstream-university.org/) ?
 * lien vers [un article de Pepperdine](https://weblogs.java.net/blog/kcpeppe/archive/2013/12/11/case-study-jvm-hotspot-flags) pour montrer qu'il n'est pas forcément nécessaire de surjouer les optimisations de performance dans le code.
 * Parler d'[Optional de guava](https://code.google.com/p/guava-libraries/wiki/UsingAndAvoidingNullExplained) dans la partie sur l'expressivité du code
+* Insister sur les interfaces fluides "qui se lisent" (par exemple `ImmutableSet.of("a", "b", "c")` de Guava)
