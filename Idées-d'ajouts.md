@@ -17,3 +17,4 @@
 * Parler d'[Optional de guava](https://code.google.com/p/guava-libraries/wiki/UsingAndAvoidingNullExplained) dans la partie sur l'expressivité du code
 * Insister sur les interfaces fluides "qui se lisent" (par exemple `ImmutableSet.of("a", "b", "c")` de Guava)
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
+* [Non Qualité : l'entente cordiale](http://thierrycros.net/?post/2014/01/25/Non-qualit%C3%A9-%3A-l-entente-cordiale)
