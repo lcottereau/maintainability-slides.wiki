@@ -19,3 +19,4 @@
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
 * [Non Qualité : l'entente cordiale](http://thierrycros.net/?post/2014/01/25/Non-qualit%C3%A9-%3A-l-entente-cordiale)
 * [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
+* [évoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
