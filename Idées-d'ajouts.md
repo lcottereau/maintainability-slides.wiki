@@ -21,3 +21,4 @@
 * [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
 * [évoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
 * Un bon article sur [la dette technique](http://blog.octo.com/maitriser-sa-dette-technique/)
+* Pour les performances, citer une exception avec [twitter](http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html)
