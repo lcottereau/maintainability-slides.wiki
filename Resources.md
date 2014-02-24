@@ -17,6 +17,7 @@ Ce qu'on n'utilisera pas :
 
 ## Littérature sur comment bien présenter
 
+* [Speaking.io](http://speaking.io)
 * [Tell a Story !](http://fr.slideshare.net/andywhitlock/how-to-do-presentations-that-dont-induce-suicide)
 * [Developer Evangelism](http://developer-evangelism.com/slides.php)
 * [Evangelism Reps](https://wiki.mozilla.org/ReMo/SIGs/Evangelism_Reps/Evangelism_Reps_Toolkit) dont [Great Talks](https://wiki.mozilla.org/Evangelism_Reps_Training_Program/GreatTalks)
