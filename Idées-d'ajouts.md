@@ -22,3 +22,4 @@
 * [évoquer Gatling en alternative à Jmeter](http://blog.xebia.fr/2013/07/11/gatling-ou-comment-ecrouler-un-serveur-alternative-a-jmeter/)
 * Un bon article sur [la dette technique](http://blog.octo.com/maitriser-sa-dette-technique/)
 * Pour les performances, citer une exception avec [twitter](http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html) ou alors citer [l'article plus généraliste de OCTO](http://blog.octo.com/la-mort-prochaine-du-ramasse-miettes/)
+* Est-ce que [ce Dilbert](http://zeroturnaround.com/wp-content/uploads/2014/02/1438.strip_.gif) est mieux que l'autre pour parler de legacy ?
