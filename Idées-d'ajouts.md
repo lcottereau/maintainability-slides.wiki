@@ -26,3 +26,4 @@
 * [The Escher cube of contraints](https://twitter.com/mattndan/statuses/443021214857310208) (dans le livre [Management 3.0](http://my.safaribooksonline.com/book/software-engineering-and-development/agile-development/9780321719027/how-to-develop-competence/ch11lev1sec3))
 * [Workflows of Refactoring](http://martinfowler.com/articles/workflowsOfRefactoring/) de Martin Fowler
 * [Clean Code Cheat Sheet](http://thierrycros.net/public/docs/Clean-Code-V2.pdf) via [Thierry Cros](http://thierrycros.net/?post/2014/03/27/Cours-%C3%A0-l-Universit%C3%A9-Paul-Sabatier-Toulouse)
+* _Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live. Code for readability._ [John F Woods](http://stackoverflow.com/questions/876089/who-wrote-this-programing-saying-always-code-as-if-the-guy-who-ends-up-maintai)
