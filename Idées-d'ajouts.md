@@ -29,3 +29,4 @@
 * _Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live. Code for readability._ [John F Woods](http://stackoverflow.com/questions/876089/who-wrote-this-programing-saying-always-code-as-if-the-guy-who-ends-up-maintai)
 * [5 apprentissages pour le débutant](http://blog.ninja-squad.com/2014/05/02/mix-it-lightning-talk/) à insérer dans la partie sur "savoir ce que l'on fait"
 * Les tests automatisés font de la documentation
+* [_You build it, you run it_](https://queue.acm.org/detail.cfm?id=1142065) chez Amazon, pour l'organisation (dont on ne parlera pas)
