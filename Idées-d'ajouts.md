@@ -31,3 +31,4 @@
 * Les tests automatisés font de la documentation
 * [_You build it, you run it_](https://queue.acm.org/detail.cfm?id=1142065) chez Amazon, pour l'organisation (dont on ne parlera pas) : les développeurs font la maintenance pour plus de contact avec les utilisateurs, une connaissance du fonctionnement en production et une meilleure prise de responsabilité.
 * [Bien utiliser merge et rebase](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/) à ajouter lorsque l'on parle de l'historique via le gestionnaire de versions
+* [Single Responsability Principle](http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)
