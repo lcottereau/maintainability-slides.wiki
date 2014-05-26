@@ -34,3 +34,4 @@
 * [Single Responsability Principle](http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)
 * [What every developer should know](http://javarevisited.blogspot.fr/2014/05/10-articles-every-programmer-must-read.html)
 * [Development Values](http://codeincomplete.com/posts/2014/5/14/development_values/)
+* parler des règles de formattage et de codage
