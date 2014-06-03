@@ -37,3 +37,4 @@
 * parler des règles de formattage et de codage
 * [parler d'éthique ?](http://www.scu.edu/ethics/practicing/focusareas/technology/resources/Students.pdf)
 * Est-ce qu'on peut insérer une [dualité de sémantique entre soi et les autres](https://twitter.com/asya999/status/473021997983604736) ?
+* gif animé : [Quand je reprends le projet d'un collègue](http://lesjoiesducode.fr/post/87677151625/quand-je-reprends-le-projet-dun-collegue)
