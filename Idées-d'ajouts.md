@@ -41,3 +41,4 @@
 * [4 commandements du code simple](http://www.c2.com/cgi/wiki?XpSimplicityRules)
 * [The solution to technical debt](http://blog.crisp.se/2013/07/12/henrikkniberg/the-solution-to-technical-debt) et [Good and bad technical code](http://blog.crisp.se/2013/10/11/henrikkniberg/good-and-bad-technical-debt) (avec une jolie image de cycle TDD?)
 * le DRY ne concerne pas que le copier-coller de lignes de codes, mais aussi les principes (par exemple, extraction d'un annuaire inversé à partir d'un annuaire, ...)
+* _If all you have is a hammer, everything looks like a nail_ : connaître les outils et utiliser celui qui est adapté au besoin
