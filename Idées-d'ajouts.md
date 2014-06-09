@@ -43,3 +43,7 @@
 * le DRY ne concerne pas que le copier-coller de lignes de codes, mais aussi les principes (par exemple, extraction d'un annuaire inversé à partir d'un annuaire, ...)
 * _If all you have is a hammer, everything looks like a nail_ : connaître les outils et utiliser celui qui est adapté au besoin
 * Il faut respecter le futur relecteur du code ([bien choisir le chapitre 29 ou 30](http://www.parleys.com/play/536770f0e4b04bb59f502713/)) et être fier de son code
+* Pour les performances
+  1. pas trop tôt
+  1. a priori, plutôt côté JVM
+  1. choisir les bonnes structures
