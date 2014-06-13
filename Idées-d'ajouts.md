@@ -48,3 +48,4 @@
   1. a priori, plutôt côté JVM
   1. choisir les bonnes structures
 * [vidéo sur la maintenabilité des tests](http://www.parleys.com/play/535fa85be4b03397a8eee8e8/) (avec un article de martin fowler pour la différence entre mock et stub)
+* un lien vers [Google Auto](https://github.com/google/auto) lorsque l'on parle de Lombok
