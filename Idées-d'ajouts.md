@@ -51,3 +51,4 @@
 * un lien vers [Google Auto](https://github.com/google/auto) lorsque l'on parle de Lombok
 * [Être fier de son code](http://blog.8thlight.com/ginny-hendry/2014/07/11/take-pride-in-your-legacy-code.html)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
+* [Un bon exemple de métaphore : le conteneur de Docker](https://www.youtube.com/watch?v=ZzQfxoMFH0U#t=210) : à la fois plus simple d'expliquer à quoi ça sert, comment ça fonctionne mais permet de documenter le code
