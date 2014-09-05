@@ -56,3 +56,4 @@
 * [Pas trop de commentaires dans du code](http://blog.8thlight.com/dariusz-pasciak/2014/08/13/an-appeal-to-cs-teachers.html)
 * [Formation usine logiciells par Ippon](http://www.slideshare.net/ippontech/usine-logicielle-java)
 * [Métaphore agricole pour le remaniement](http://xprogramming.com/articles/refactoring-not-on-the-backlog/)
+* [Code review avec git](http://alistapart.com/article/running-code-reviews-with-confidence)
