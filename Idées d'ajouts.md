@@ -57,3 +57,4 @@
 * [Formation usine logiciells par Ippon](http://www.slideshare.net/ippontech/usine-logicielle-java)
 * [Métaphore agricole pour le remaniement](http://xprogramming.com/articles/refactoring-not-on-the-backlog/)
 * [Code review avec git](http://alistapart.com/article/running-code-reviews-with-confidence)
+* [Code is not like litterature](http://onehundredacorns.wordpress.com/2014/09/10/extreme-programmers-paris-xpropa-second-meetup/) dans la partie sur la lisibilité
