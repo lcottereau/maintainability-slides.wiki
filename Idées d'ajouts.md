@@ -60,3 +60,4 @@
 * [Code is not like litterature](http://onehundredacorns.wordpress.com/2014/09/10/extreme-programmers-paris-xpropa-second-meetup/) dans la partie sur la lisibilité
 * [Tech Trends sur le craftmanship](http://techtrends.xebia.fr/techtrends-xebia-craft.pdf)
 * [XKCD se parler à son futur soi-même](https://xkcd.com/1421/)
+* [Eléments de langage sur qui a écrit du code](http://imgur.com/M5wl14r)
