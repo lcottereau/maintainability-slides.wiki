@@ -61,3 +61,4 @@
 * [Tech Trends sur le craftmanship](http://techtrends.xebia.fr/techtrends-xebia-craft.pdf)
 * [XKCD se parler à son futur soi-même](https://xkcd.com/1421/)
 * [Eléments de langage sur qui a écrit du code](http://imgur.com/M5wl14r)
+* Remercier à la fin les producteurs des bouts de code utilisés (c'est en discutant de ses erreurs que l'on progresse le plus, en informatique comme dans tous les sujets)
