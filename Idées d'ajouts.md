@@ -63,3 +63,4 @@
 * [Eléments de langage sur qui a écrit du code](http://imgur.com/M5wl14r)
 * Remercier à la fin les producteurs des bouts de code utilisés (c'est en discutant de ses erreurs que l'on progresse le plus, en informatique comme dans tous les sujets)
 * [Un exemple d'intégration JIRA/Gitlab/Jenkins](https://blog.logentries.com/2014/10/our-favorite-continuous-delivery-tools/) : si aucune user story n'est mentionnée, le commit est rejeté.
+* [Writing maintainable code](https://secure.phabricator.com/book/phabflavor/article/writing_reviewable_code/)
