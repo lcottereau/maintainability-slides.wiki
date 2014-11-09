@@ -34,7 +34,6 @@
 * [vidéo sur la maintenabilité des tests](http://www.parleys.com/play/535fa85be4b03397a8eee8e8/) (avec un article de martin fowler pour la différence entre mock et stub)
 * un lien vers [Google Auto](https://github.com/google/auto) lorsque l'on parle de Lombok
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
-* [Un bon exemple de métaphore : le conteneur de Docker](https://www.youtube.com/watch?v=ZzQfxoMFH0U#t=210) : à la fois plus simple d'expliquer à quoi ça sert, comment ça fonctionne mais permet de documenter le code
 * [Des idées d'outils à utiliser](https://speakerdeck.com/tombujok/33-things-you-want-to-do-better-3)
 * [Pas trop de commentaires dans du code](http://blog.8thlight.com/dariusz-pasciak/2014/08/13/an-appeal-to-cs-teachers.html)
 * [Formation usine logiciells par Ippon](http://www.slideshare.net/ippontech/usine-logicielle-java)
