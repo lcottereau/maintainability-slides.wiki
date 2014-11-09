@@ -7,7 +7,6 @@
   * Collective Code ownership
   * Evolution des coûts de changement en fonction de l'entretien (remaniement)
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
-* On peut vouloir factoriser du code entre plusieurs projets (plusieurs dev). bibliothèque partagée.
 * On lit du code 9 fois plus souvent que l'on n'en écrit (source ?)
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * [How to be a programmer](http://samizdat.mines.edu/howto/HowToBeAProgrammer.html)
