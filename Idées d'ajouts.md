@@ -15,7 +15,6 @@
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
 * [Non Qualité : l'entente cordiale](http://thierrycros.net/?post/2014/01/25/Non-qualit%C3%A9-%3A-l-entente-cordiale)
 * [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
-* Un bon article sur [la dette technique](http://blog.octo.com/maitriser-sa-dette-technique/)
 * Pour les performances, citer une exception avec [twitter](http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html) ou alors citer [l'article plus généraliste de OCTO](http://blog.octo.com/la-mort-prochaine-du-ramasse-miettes/)
 * [The Escher cube of contraints](https://twitter.com/mattndan/statuses/443021214857310208) (dans le livre [Management 3.0](http://my.safaribooksonline.com/book/software-engineering-and-development/agile-development/9780321719027/how-to-develop-competence/ch11lev1sec3))
 * [Workflows of Refactoring](http://martinfowler.com/articles/workflowsOfRefactoring/) de Martin Fowler
