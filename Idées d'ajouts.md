@@ -6,7 +6,6 @@
   * parler du domain driven design (en même temps que la métaphore): proposer un langage universel entre dev, exploitants et utilisateurs.
   * Collective Code ownership
   * Evolution des coûts de changement en fonction de l'entretien (remaniement)
-* Evoquer le [Kaizen](https://en.wikipedia.org/wiki/Kaizen) dans le remaniement permanent et/ou la stratégie de reprise
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
 * [Étapes de résolution d'un problème](http://blog.8thlight.com/doug-bradbury/2013/10/08/stuck-in-the-muck.html)
 * On peut vouloir factoriser du code entre plusieurs projets (plusieurs dev). bibliothèque partagée.
