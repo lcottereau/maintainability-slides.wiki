@@ -9,7 +9,7 @@
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * mini-retrospective agile à la fin ?
-* Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf journées agiles BDD
+* Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf [journées agiles BDD](http://fr.slideshare.net/agnes_crepet/iut-agile-lyon-20-nov-2013-bdd-28492949)
 * ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
 * Image sur le product owner tiré de la présentation de Romain Couturier ?
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
