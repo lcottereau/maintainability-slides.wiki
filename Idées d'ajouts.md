@@ -32,10 +32,6 @@
 * [The solution to technical debt](http://blog.crisp.se/2013/07/12/henrikkniberg/the-solution-to-technical-debt) et [Good and bad technical code](http://blog.crisp.se/2013/10/11/henrikkniberg/good-and-bad-technical-debt) (avec une jolie image de cycle TDD?)
 * le DRY ne concerne pas que le copier-coller de lignes de codes, mais aussi les principes (par exemple, extraction d'un annuaire inversé à partir d'un annuaire, ...)
 * _If all you have is a hammer, everything looks like a nail_ : connaître les outils et utiliser celui qui est adapté au besoin
-* Pour les performances
-  1. pas trop tôt
-  1. a priori, plutôt côté JVM
-  1. choisir les bonnes structures
 * [vidéo sur la maintenabilité des tests](http://www.parleys.com/play/535fa85be4b03397a8eee8e8/) (avec un article de martin fowler pour la différence entre mock et stub)
 * un lien vers [Google Auto](https://github.com/google/auto) lorsque l'on parle de Lombok
 * [Être fier de son code](http://blog.8thlight.com/ginny-hendry/2014/07/11/take-pride-in-your-legacy-code.html)
