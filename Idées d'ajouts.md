@@ -12,8 +12,6 @@
 * Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf journées agiles BDD
 * ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
 * Image sur le product owner tiré de la présentation de Romain Couturier ?
-* Parler d'[Optional de guava](https://code.google.com/p/guava-libraries/wiki/UsingAndAvoidingNullExplained) dans la partie sur l'expressivité du code
-* Insister sur les interfaces fluides "qui se lisent" (par exemple `ImmutableSet.of("a", "b", "c")` de Guava)
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
 * [Non Qualité : l'entente cordiale](http://thierrycros.net/?post/2014/01/25/Non-qualit%C3%A9-%3A-l-entente-cordiale)
 * [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
