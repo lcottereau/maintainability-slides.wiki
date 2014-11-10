@@ -37,4 +37,3 @@
 * [Des idées d'outils à utiliser](https://speakerdeck.com/tombujok/33-things-you-want-to-do-better-3)
 * [Pas trop de commentaires dans du code](http://blog.8thlight.com/dariusz-pasciak/2014/08/13/an-appeal-to-cs-teachers.html)
 * [Formation usine logiciells par Ippon](http://www.slideshare.net/ippontech/usine-logicielle-java)
-* [Métaphore agricole pour le remaniement](http://xprogramming.com/articles/refactoring-not-on-the-backlog/)
