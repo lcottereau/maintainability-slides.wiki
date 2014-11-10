@@ -42,4 +42,3 @@
 * [Code is not like litterature](http://onehundredacorns.wordpress.com/2014/09/10/extreme-programmers-paris-xpropa-second-meetup/) dans la partie sur la lisibilité
 * [Tech Trends sur le craftmanship](http://techtrends.xebia.fr/techtrends-xebia-craft.pdf)
 * [Eléments de langage sur qui a écrit du code](http://imgur.com/M5wl14r)
-* Remercier à la fin les producteurs des bouts de code utilisés (c'est en discutant de ses erreurs que l'on progresse le plus, en informatique comme dans tous les sujets)
