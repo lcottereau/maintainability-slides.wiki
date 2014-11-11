@@ -30,5 +30,4 @@
 * Est-ce qu'on peut insérer une [dualité de sémantique entre soi et les autres](https://twitter.com/asya999/status/473021997983604736) ?
 * [4 commandements du code simple](http://www.c2.com/cgi/wiki?XpSimplicityRules)
 * [The solution to technical debt](http://blog.crisp.se/2013/07/12/henrikkniberg/the-solution-to-technical-debt) et [Good and bad technical code](http://blog.crisp.se/2013/10/11/henrikkniberg/good-and-bad-technical-debt) (avec une jolie image de cycle TDD?)
-* le DRY ne concerne pas que le copier-coller de lignes de codes, mais aussi les principes (par exemple, extraction d'un annuaire inversé à partir d'un annuaire, ...)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
