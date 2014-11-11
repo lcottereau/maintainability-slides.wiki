@@ -35,4 +35,3 @@
 * un lien vers [Google Auto](https://github.com/google/auto) lorsque l'on parle de Lombok
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
 * [Des idées d'outils à utiliser](https://speakerdeck.com/tombujok/33-things-you-want-to-do-better-3)
-* [Pas trop de commentaires dans du code](http://blog.8thlight.com/dariusz-pasciak/2014/08/13/an-appeal-to-cs-teachers.html)
