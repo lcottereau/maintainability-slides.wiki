@@ -34,4 +34,3 @@
 * [vidéo sur la maintenabilité des tests](http://www.parleys.com/play/535fa85be4b03397a8eee8e8/) (avec un article de martin fowler pour la différence entre mock et stub)
 * un lien vers [Google Auto](https://github.com/google/auto) lorsque l'on parle de Lombok
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
-* [Des idées d'outils à utiliser](https://speakerdeck.com/tombujok/33-things-you-want-to-do-better-3)
