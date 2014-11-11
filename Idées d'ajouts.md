@@ -27,5 +27,4 @@
 * [Development Values](http://codeincomplete.com/posts/2014/5/14/development_values/)
 * parler des règles de formattage et de codage
 * [parler d'éthique ?](http://www.scu.edu/ethics/practicing/focusareas/technology/resources/Students.pdf)
-* Est-ce qu'on peut insérer une [dualité de sémantique entre soi et les autres](https://twitter.com/asya999/status/473021997983604736) ?
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
