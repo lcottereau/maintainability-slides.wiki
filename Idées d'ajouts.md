@@ -24,5 +24,4 @@
 * [Bien utiliser merge et rebase](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/) à ajouter lorsque l'on parle de l'historique via le gestionnaire de versions
 * [Single Responsability Principle](http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)
 * [What every developer should know](http://javarevisited.blogspot.fr/2014/05/10-articles-every-programmer-must-read.html)
-* [Development Values](http://codeincomplete.com/posts/2014/5/14/development_values/)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
