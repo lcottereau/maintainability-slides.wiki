@@ -26,5 +26,4 @@
 * [What every developer should know](http://javarevisited.blogspot.fr/2014/05/10-articles-every-programmer-must-read.html)
 * [Development Values](http://codeincomplete.com/posts/2014/5/14/development_values/)
 * parler des règles de formattage et de codage
-* [parler d'éthique ?](http://www.scu.edu/ethics/practicing/focusareas/technology/resources/Students.pdf)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
