@@ -20,5 +20,4 @@
 * [Workflows of Refactoring](http://martinfowler.com/articles/workflowsOfRefactoring/) de Martin Fowler
 * [Clean Code Cheat Sheet](http://thierrycros.net/public/docs/Clean-Code-V2.pdf) via [Thierry Cros](http://thierrycros.net/?post/2014/03/27/Cours-%C3%A0-l-Universit%C3%A9-Paul-Sabatier-Toulouse)
 * [5 apprentissages pour le débutant](http://blog.ninja-squad.com/2014/05/02/mix-it-lightning-talk/) à insérer dans la partie sur "savoir ce que l'on fait"
-* Les tests automatisés font de la documentation
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
