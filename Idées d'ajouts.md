@@ -9,6 +9,5 @@
 * Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * mini-retrospective agile à la fin ?
-* Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf [journées agiles BDD](http://fr.slideshare.net/agnes_crepet/iut-agile-lyon-20-nov-2013-bdd-28492949)
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
