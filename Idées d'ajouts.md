@@ -17,5 +17,4 @@
 * [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
 * Pour les performances, citer une exception avec [twitter](http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html) ou alors citer [l'article plus généraliste de OCTO](http://blog.octo.com/la-mort-prochaine-du-ramasse-miettes/)
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
-* [Workflows of Refactoring](http://martinfowler.com/articles/workflowsOfRefactoring/) de Martin Fowler
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
