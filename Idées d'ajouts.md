@@ -22,5 +22,4 @@
 * [5 apprentissages pour le débutant](http://blog.ninja-squad.com/2014/05/02/mix-it-lightning-talk/) à insérer dans la partie sur "savoir ce que l'on fait"
 * Les tests automatisés font de la documentation
 * [Bien utiliser merge et rebase](http://www.git-attitude.fr/2014/05/04/bien-utiliser-git-merge-et-rebase/) à ajouter lorsque l'on parle de l'historique via le gestionnaire de versions
-* [Single Responsability Principle](http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
