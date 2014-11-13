@@ -12,6 +12,5 @@
 * Image Red-Green-Refactor (Rouge-Vert-Bleu) un peu plus jolie, cf [journées agiles BDD](http://fr.slideshare.net/agnes_crepet/iut-agile-lyon-20-nov-2013-bdd-28492949)
 * ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
-* [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
