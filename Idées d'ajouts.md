@@ -13,7 +13,6 @@
 * ajouter les tests d'acceptations sur le schéma sur les sémantiques de tests
 * Image sur le product owner tiré de la présentation de Romain Couturier ?
 * [Versionnage Sémantique](http://semver.org/) pour les numéros de version
-* [Non Qualité : l'entente cordiale](http://thierrycros.net/?post/2014/01/25/Non-qualit%C3%A9-%3A-l-entente-cordiale)
 * [Canary tests](http://cyrille.martraire.com/2014/02/canary-tests/) dans les types de tests
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
