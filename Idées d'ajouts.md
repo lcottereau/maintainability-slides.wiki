@@ -1,12 +1,6 @@
-* Parler du _software crafmanship_ dans la partie sur la responsabilité ?
-  * lien vers le [xebia tech trends](http://techtrends.xebia.fr/#tabs-4)
-  * lien avec le compagnonage des artisans : apprentissage (humilité), mentoring, discipline, passion (implication). Artisanat = pragmatisme et bon sens. La qualité est importante mais il faut avant tout répondre au besoin de l'utilisateur
-  * la veille technologique est un devoir
-  * intérêt du TDD : design émergent, documentation par les tests (les fonctions telles qu'elles sont prévues pour être utilisées), non régression construit au fur et à mesure
-  * parler du domain driven design (en même temps que la métaphore): proposer un langage universel entre dev, exploitants et utilisateurs.
-  * Collective Code ownership
-  * Evolution des coûts de changement en fonction de l'entretien (remaniement)
-* Dupliquer le _Comprenez ce que vous faîtes_ dans _Prenez vos responsabilités_ ?
+* intérêt du TDD : design émergent, documentation par les tests (les fonctions telles qu'elles sont prévues pour être utilisées), non régression construit au fur et à mesure
+* parler du domain driven design (en même temps que la métaphore): proposer un langage universel entre dev, exploitants et utilisateurs.
+* Evolution des coûts de changement en fonction de l'entretien (remaniement)
 * exemple plus expliqué pour les tests unitaires : étape sans Mock ? Indiquer clairement qu'il y a une classe de test qui utilise la classe à tester.
 * mini-retrospective agile à la fin ?
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
