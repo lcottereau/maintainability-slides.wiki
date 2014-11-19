@@ -11,4 +11,3 @@
 * mini-retrospective agile à la fin ?
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
-* [SQALE par SonarQube](http://www.sonarsource.com/products/plugins/governance/sqale/)
