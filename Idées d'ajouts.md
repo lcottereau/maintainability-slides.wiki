@@ -3,3 +3,4 @@
 * mini-retrospective agile à la fin ?
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
 * [Qu'est-ce qui fait un bon développeur](http://fierdetredeveloppeur.org/2014/07/quest-ce-qui-fait-un-bon-dveloppeur/)
+* Une [chouette image de quick-fix](https://twitter.com/DownloadMoreRam/status/514573926928625664?s=03) ?
