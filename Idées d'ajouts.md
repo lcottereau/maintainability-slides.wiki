@@ -6,3 +6,4 @@
 * Une [chouette image de quick-fix](https://twitter.com/DownloadMoreRam/status/514573926928625664?s=03) ?
 * [Mettre en place la culture de l'artisanat](http://blog.octo.com/software-craftsmanship-une-culture-a-transmettre/)
 * Chaque année, [50% du code change chez Google](http://www.sonarqube.org/do-you-care-about-your-code-track-code-coverage-on-new-code-right-now/)
+* [Du code centré sur l'humain](http://fr.slideshare.net/objetdirect/faire-ducodecentresurlhumain-devoxx) avec une image assez sympa
