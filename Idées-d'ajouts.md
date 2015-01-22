@@ -8,3 +8,4 @@
 * Chaque année, [50% du code change chez Google](http://www.sonarqube.org/do-you-care-about-your-code-track-code-coverage-on-new-code-right-now/)
 * [Du code centré sur l'humain](http://fr.slideshare.net/objetdirect/faire-ducodecentresurlhumain-devoxx) avec une image assez sympa
 * un article sur [la surgénéralisation](https://medium.com/@fredriknoren/on-generalization-608949214e63)
+* [tester les microservices](http://martinfowler.com/articles/microservice-testing/)
