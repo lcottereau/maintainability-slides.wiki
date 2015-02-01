@@ -10,3 +10,4 @@
 * un article sur [la surgénéralisation](https://medium.com/@fredriknoren/on-generalization-608949214e63)
 * [tester les microservices](http://martinfowler.com/articles/microservice-testing/)
 * [Single Responsability Principle](http://blog.8thlight.com/elizabeth-engelman/2015/01/22/single-responsibility-principle-why-does-it-matter.html)
+* [Nommage de classes](http://piotrpasich.com/classmanager-you-shall-not-pass/)
