@@ -12,3 +12,4 @@
 * [Single Responsability Principle](http://blog.8thlight.com/elizabeth-engelman/2015/01/22/single-responsibility-principle-why-does-it-matter.html)
 * [Nommage de classes](http://piotrpasich.com/classmanager-you-shall-not-pass/)
 * [Problème avec les indicateurs](http://lmsgoncalves.com/2015/01/29/cost-streamlinezation-can-destroy-company/)
+* [Piliers du Clean Code}(http://blog.octo.com/ecrire-du-code-propre-les-piliers/)
