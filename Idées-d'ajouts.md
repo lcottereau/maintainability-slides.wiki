@@ -14,3 +14,4 @@
 * [Problème avec les indicateurs](http://lmsgoncalves.com/2015/01/29/cost-streamlinezation-can-destroy-company/)
 * [Piliers du Clean Code](http://blog.octo.com/ecrire-du-code-propre-les-piliers/)
 * [Git-game](http://korben.info/git-game-devinez-cest-gagne.html) pour parler des commentaires dans le code
+* [Build Binaries Only Once](http://blog.arungupta.me/build-binaries-only-once-continuous-deployment/)
