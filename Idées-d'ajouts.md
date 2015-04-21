@@ -16,3 +16,4 @@
 * [Git-game](http://korben.info/git-game-devinez-cest-gagne.html) pour parler des commentaires dans le code
 * [Build Binaries Only Once](http://blog.arungupta.me/build-binaries-only-once-continuous-deployment/)
 * [La revue de code vue par Octo](http://blog.octo.com/revue-de-code-quel-format-choisir/)
+* [Le nommage dans la qualité de code](http://blog.octo.com/ecrire-du-code-propre-le-nommage/)
