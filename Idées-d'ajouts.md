@@ -18,3 +18,4 @@
 * [La revue de code vue par Octo](http://blog.octo.com/revue-de-code-quel-format-choisir/)
 * [Le nommage dans la qualité de code](http://blog.octo.com/ecrire-du-code-propre-le-nommage/)
 * [Lessons learned in software development](http://henrikwarne.com/2015/04/16/lessons-learned-in-software-development/)
+* [9 anti-patterns](http://sahandsaba.com/nine-anti-patterns-every-programmer-should-be-aware-of-with-examples.html)
