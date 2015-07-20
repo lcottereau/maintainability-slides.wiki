@@ -21,3 +21,4 @@
 * [9 anti-patterns](http://sahandsaba.com/nine-anti-patterns-every-programmer-should-be-aware-of-with-examples.html)
 * [Kata avec exemple](http://claysnow.co.uk/recycling-tests-in-tdd/)
 * [Comment rédiger des messages de commit](http://chris.beams.io/posts/git-commit/)
+* [Ne pas copier le code sans comprendre](http://christianheilmann.com/2015/07/17/the-full-stackoverflow-developer/)
