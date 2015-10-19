@@ -2,3 +2,4 @@
 * [The Escher cube of contraints](https://www.flickr.com/photos/jurgenappelo/5201873836/)
 * [Kata avec exemple](http://claysnow.co.uk/recycling-tests-in-tdd/)
 * [Runnable Documentation](http://githubengineering.com/runnable-documentation/)
+* [How to become a great front end engineer](http://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/)
