@@ -3,3 +3,4 @@
 * [Kata avec exemple](http://claysnow.co.uk/recycling-tests-in-tdd/)
 * [Runnable Documentation](http://githubengineering.com/runnable-documentation/)
 * [How to become a great front end engineer](http://philipwalton.com/articles/how-to-become-a-great-front-end-engineer/)
+* Expliquer en quoi la majeure partie est valable pour tous les langages (sonar marche aussi pour tout)
