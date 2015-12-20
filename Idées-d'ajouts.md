@@ -7,3 +7,4 @@
 * [Une explication longue sur la théorie de la fenêtre brisée](https://blog.8thlight.com/alexandru-codreanu/dario-garcia/lucas-giudice/2015/10/30/caring-coding.html) qui pourrait remplacer le lien vers wikipedia
 * [La difficulté du choix d’une abstraction réside dans la perte de savoir-faire et de curiosité qu’elle entraine](https://larlet.fr/david/blog/2015/javascript-abstraction/)
 * [Objets Calisthenics](http://williamdurand.fr/2013/06/03/object-calisthenics/)
+* Lego 4 Scrum
