@@ -8,4 +8,4 @@
 * [La difficulté du choix d’une abstraction réside dans la perte de savoir-faire et de curiosité qu’elle entraine](https://larlet.fr/david/blog/2015/javascript-abstraction/)
 * [Objets Calisthenics](http://williamdurand.fr/2013/06/03/object-calisthenics/)
 * Lego 4 Scrum
-* [http://blog.xebia.fr/2016/01/13/extreme-carpaccio/ Extreme Carpaccio]
+* [Extreme Carpaccio](http://blog.xebia.fr/2016/01/13/extreme-carpaccio/)
