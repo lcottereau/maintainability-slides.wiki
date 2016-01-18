@@ -9,3 +9,4 @@
 * [Objets Calisthenics](http://williamdurand.fr/2013/06/03/object-calisthenics/)
 * Lego 4 Scrum
 * [Extreme Carpaccio](http://blog.xebia.fr/2016/01/13/extreme-carpaccio/)
+* [un article sur le software craftmanship](http://blog.octo.com/ce-quon-ne-mavait-pas-dit-sur-le-developpement/)
