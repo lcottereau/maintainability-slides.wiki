@@ -11,3 +11,4 @@
 * [Extreme Carpaccio](http://blog.xebia.fr/2016/01/13/extreme-carpaccio/)
 * [un article sur le software craftmanship](http://blog.octo.com/ce-quon-ne-mavait-pas-dit-sur-le-developpement/)
 * [description d'interfaces fluides et problèmes](https://ocramius.github.io/blog/fluent-interfaces-are-evil/)
+* [Lean Poker](https://blog.heroku.com/archives/2016/2/2/how_lean_poker_teaches_continuous_deployment_on_heroku)
