@@ -12,3 +12,4 @@
 * [un article sur le software craftmanship](http://blog.octo.com/ce-quon-ne-mavait-pas-dit-sur-le-developpement/)
 * [description d'interfaces fluides et problèmes](https://ocramius.github.io/blog/fluent-interfaces-are-evil/)
 * [Lean Poker](https://blog.heroku.com/archives/2016/2/2/how_lean_poker_teaches_continuous_deployment_on_heroku)
+* [article sur la documentation](http://www.touilleur-express.fr/2016/02/06/et-elle-est-ou-la-doc/)
