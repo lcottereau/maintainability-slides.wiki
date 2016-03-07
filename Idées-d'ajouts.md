@@ -16,3 +16,4 @@
 * [A good architect leaves a footprint](http://erichradstake.nl/post/55338239514/a-good-architect-leaves-a-footprint-another)
 * [How to deploy software](https://zachholman.com/posts/deploying-software)
 * [GitMiner](http://korben.info/gitminer-fouiller-github-profondeur.html) pour fouiller (des mots de passe par exemple) dans un dépôt Git
+* [Simplicité](http://jonjagger.blogspot.fr/2016/03/simplicity.html)
