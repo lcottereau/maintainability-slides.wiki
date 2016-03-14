@@ -17,3 +17,4 @@
 * [How to deploy software](https://zachholman.com/posts/deploying-software)
 * [GitMiner](http://korben.info/gitminer-fouiller-github-profondeur.html) pour fouiller (des mots de passe par exemple) dans un dépôt Git
 * [Simplicité](http://jonjagger.blogspot.fr/2016/03/simplicity.html)
+* [Collaboration best practises avec git et github](http://delicious-insights.com/git-github-collab-bp.pdf)
