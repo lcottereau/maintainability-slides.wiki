@@ -18,3 +18,4 @@
 * [GitMiner](http://korben.info/gitminer-fouiller-github-profondeur.html) pour fouiller (des mots de passe par exemple) dans un dépôt Git
 * [Simplicité](http://jonjagger.blogspot.fr/2016/03/simplicity.html)
 * [Collaboration best practises avec git et github](http://delicious-insights.com/git-github-collab-bp.pdf)
+* [Danger de laisser des credentials sur le dépôt de code](http://www.techspot.com/news/56127-10000-aws-secret-access-keys-carelessly-left-in-code-uploaded-to-github.html)
